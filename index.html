@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COFFEE EAT — La Carte · Restaurant &amp; Café · Bab Ezzouar</title>
+<meta name="description" content="La carte de COFFEE EAT, restaurant &amp; café à Sorecal - Bab Ezzouar : pizzas napolitaines, pâtes, plats du jour, desserts maison, cocktails signature et cafés. Ouvert de 11h30 à 23h00.">
+<meta name="theme-color" content="#174532" id="meta-theme">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="COFFEE EAT — La Carte">
+<meta property="og:description" content="Restaurant &amp; Café · Sorecal - Bab Ezzouar · 11h30 – 23h00">
+<meta property="og:image" content="https://coffee-eat.pages.dev/assets/og-cover.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(() => {
+  try {
+    const t = localStorage.getItem("ce_theme");
+    const theme = (t === "dark" || t === "light") ? t : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = theme;
+    const l = localStorage.getItem("ce_lang");
+    if (l === "ar") { document.documentElement.lang = "ar"; document.documentElement.dir = "rtl"; }
+  } catch (_) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Jost:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="assets/logo-mark.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"COFFEE EAT","servesCuisine":["Café","Pizza","Pâtes","Desserts"],"telephone":"+213770073910","address":{"@type":"PostalAddress","streetAddress":"Sorecal","addressLocality":"Bab Ezzouar","addressCountry":"DZ"},"geo":{"@type":"GeoCoordinates","latitude":36.73276,"longitude":3.18897},"openingHours":"Mo-Su 11:30-23:00","priceRange":"DA","sameAs":["https://www.instagram.com/coffeeat_dz/"]}
+</script>
+<style>
+:root{
+  --bg:#FAF8F3;
+  --surface:#F3EFE6;
+  --surface-elev:#FFFFFF;
+  --ink:#1A1E1C;
+  --heading:#174532;
+  --accent:#1D523B;
+  --gold:#C5A872;
+  --gold-ink:#9A7B45;
+  --muted:rgba(26,30,28,.64);
+  --placeholder:rgba(26,30,28,.46);
+  --line:rgba(23,69,50,.13);
+  --line-2:rgba(23,69,50,.24);
+  --bar-bg:rgba(250,248,243,.88);
+  --pill-active-bg:#174532;
+  --pill-active-fg:#FAF8F3;
+  --cover-bg:#174532;
+  --cover-fg:#FAF8F3;
+  --foot-bg:#174532;
+  --foot-fg:#FAF8F3;
+  --tap-bg:rgba(23,69,50,.04);
+  --shadow-bar:0 12px 28px -22px rgba(23,69,50,.45);
+  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --wrap:1120px; --pad:20px; --sticky-h:148px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+html[data-theme="dark"]{
+  --bg:#0E1512;
+  --surface:#16221D;
+  --surface-elev:#1C2B24;
+  --ink:#F3EFE6;
+  --heading:#F3EFE6;
+  --accent:#D5BA84;
+  --gold:#C5A872;
+  --gold-ink:#C5A872;
+  --muted:rgba(243,239,230,.66);
+  --placeholder:rgba(243,239,230,.44);
+  --line:rgba(243,239,230,.1);
+  --line-2:rgba(197,168,114,.3);
+  --bar-bg:rgba(14,21,18,.88);
+  --pill-active-bg:#C5A872;
+  --pill-active-fg:#0E1512;
+  --cover-bg:#0B120F;
+  --cover-fg:#F3EFE6;
+  --foot-bg:#0B120F;
+  --foot-fg:#F3EFE6;
+  --tap-bg:rgba(243,239,230,.04);
+  --shadow-bar:0 14px 32px -20px rgba(0,0,0,.75);
+}
+html[dir="rtl"]{
+  --serif:"Amiri","Traditional Arabic",Georgia,serif;
+  --sans:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:var(--sticky-h)}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;transition:background-color .35s var(--ease),color .35s var(--ease)}
+img{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.mark{display:block;background:currentColor;-webkit-mask:url(assets/logo-mark.png) center/contain no-repeat;mask:url(assets/logo-mark.png) center/contain no-repeat}
+.sprig{display:block;width:112px;height:16px;color:var(--gold)}
+
+/* ——— Land to Sea Style Opening Cover (100dvh, Pure & Distraction-Free) ——— */
+.cover{
+  position:relative;
+  min-height:100vh;
+  min-height:100dvh;
+  background:var(--cover-bg);
+  color:var(--cover-fg);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:calc(36px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom));
+  overflow:hidden;
+  transition:background-color .45s var(--ease);
+}
+.cover::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 44%,rgba(197,168,114,.07),transparent 62%);
+  pointer-events:none;
+}
+.cover-center{
+  position:relative;
+  z-index:1;
+  margin:auto 0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.cover .mark{
+  width:clamp(184px,34vw,244px);
+  height:clamp(184px,34vw,244px);
+  color:var(--cover-fg);
+  opacity:0;
+  transform:translateY(10px) scale(.985);
+  animation:cover-rise 1.15s var(--ease) .08s forwards;
+}
+.cover-ar-brand{
+  display:none;
+  margin:14px 0 0;
+  font:400 22px/1.2 var(--serif);
+  color:var(--gold);
+  letter-spacing:0;
+  opacity:0;
+  transform:translateY(8px);
+  animation:cover-rise 1.1s var(--ease) .2s forwards;
+}
+html[dir="rtl"] .cover-ar-brand{display:block}
+.cover-cue{
+  position:relative;
+  z-index:1;
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  padding:10px 18px 4px;
+  color:rgba(250,248,243,.84);
+  text-decoration:none;
+  opacity:0;
+  transform:translateY(8px);
+  animation:cover-rise 1.1s var(--ease) .34s forwards;
+  transition:color .3s var(--ease),transform .3s var(--ease);
+}
+.cover-cue:hover{color:var(--gold);transform:translateY(2px)}
+.cover-cue-label{
+  font:500 12px/1.2 var(--sans);
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  padding-inline-start:.26em;
+}
+html[dir="rtl"] .cover-cue-label{
+  font-size:14px;
+  letter-spacing:.02em;
+  text-transform:none;
+  padding-inline-start:0;
+}
+.cover-cue-line{
+  display:block;
+  width:1px;
+  height:34px;
+  background:linear-gradient(to bottom,var(--gold),rgba(197,168,114,0));
+  transform-origin:top;
+  animation:cue-pulse 2.6s var(--ease) 1.2s infinite;
+}
+@keyframes cover-rise{to{opacity:1;transform:none}}
+@keyframes cue-pulse{
+  0%,100%{transform:scaleY(1);opacity:.85}
+  50%{transform:scaleY(.62);opacity:.4}
+}
+
+/* ——— Menu Shell & Sticky Top Bar ——— */
+.menu-shell{position:relative;background:var(--bg);transition:background-color .35s var(--ease)}
+.bar{
+  position:sticky;
+  top:0;
+  z-index:25;
+  background:var(--bar-bg);
+  -webkit-backdrop-filter:blur(16px) saturate(1.2);
+  backdrop-filter:blur(16px) saturate(1.2);
+  border-bottom:1px solid var(--line);
+  transition:background-color .35s var(--ease),border-color .3s,box-shadow .3s;
+}
+.bar.is-stuck{box-shadow:var(--shadow-bar)}
+.bar-in{max-width:var(--wrap);margin:0 auto;padding:10px var(--pad) 11px;display:flex;flex-direction:column;gap:9px}
+.bar-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:36px}
+.bar-brand{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  color:var(--heading);
+  min-width:0;
+}
+.bar-brand .mark{width:28px;height:28px;flex:none;color:var(--gold)}
+.bar-brand-text{display:flex;flex-direction:column;min-width:0}
+.bar-brand-name{font:600 17px/1.1 var(--serif);letter-spacing:.06em;white-space:nowrap}
+html[dir="rtl"] .bar-brand-name{letter-spacing:0;font-size:18px;font-weight:700}
+.bar-brand-meta{font:400 11.5px/1.25 var(--sans);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Controls: Language (FR | عربي) & Theme (Light / Dark) */
+.bar-actions{display:flex;align-items:center;gap:8px;flex:none}
+.lang-switch{
+  display:inline-flex;
+  align-items:center;
+  height:34px;
+  padding:2px;
+  border:1px solid var(--line-2);
+  border-radius:999px;
+  background:var(--surface);
+}
+.lang-btn{
+  height:28px;
+  padding:0 11px;
+  border-radius:999px;
+  font:500 12px/28px var(--sans);
+  letter-spacing:.04em;
+  color:var(--muted);
+  transition:background-color .25s var(--ease),color .25s var(--ease);
+}
+.lang-btn[data-lang="fr"]{font-family:"Jost",system-ui,sans-serif}
+.lang-btn[data-lang="ar"]{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:0;font-size:12.5px}
+.lang-btn[aria-pressed="true"]{
+  background:var(--pill-active-bg);
+  color:var(--pill-active-fg);
+  font-weight:600;
+}
+.theme-btn{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:1px solid var(--line-2);
+  background:var(--surface);
+  color:var(--heading);
+  display:grid;
+  place-items:center;
+  transition:border-color .25s,background-color .25s,color .25s,transform .25s var(--ease);
+}
+.theme-btn:hover{border-color:var(--gold);transform:rotate(12deg)}
+.theme-btn svg{width:16px;height:16px}
+.theme-btn .ic-sun{display:none}
+html[data-theme="dark"] .theme-btn .ic-sun{display:block}
+html[data-theme="dark"] .theme-btn .ic-moon{display:none}
+
+/* Search & Category Pills row */
+.bar-nav{display:flex;flex-direction:column;gap:9px}
+.search{position:relative}
+.search-ic{
+  position:absolute;
+  inset-inline-start:15px;
+  top:50%;
+  width:16px;
+  height:16px;
+  transform:translateY(-50%);
+  color:var(--accent);
+  opacity:.78;
+  pointer-events:none;
+}
+.search input{
+  width:100%;
+  height:42px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--surface);
+  color:var(--ink);
+  padding-block:0;
+  padding-inline:40px 42px;
+  font-size:15.5px;
+  outline:none;
+  transition:border-color .2s,background-color .2s;
+  -webkit-appearance:none;
+  appearance:none;
+}
+.search input::placeholder{color:var(--placeholder)}
+.search input:focus{border-color:var(--gold);background:var(--surface-elev)}
+.search input::-webkit-search-cancel-button{display:none}
+.search-clear{
+  position:absolute;
+  inset-inline-end:5px;
+  top:50%;
+  transform:translateY(-50%);
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--muted);
+  transition:background-color .2s;
+}
+.search-clear:hover{background:var(--tap-bg)}
+.search-clear svg{width:14px;height:14px}
+.search-clear[hidden]{display:none}
+
+.pills{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  margin:0 calc(var(--pad) * -1);
+  padding:2px var(--pad);
+  scroll-padding:0 var(--pad);
+  -webkit-mask:linear-gradient(90deg,transparent,#000 var(--pad),#000 calc(100% - var(--pad)),transparent);
+  mask:linear-gradient(90deg,transparent,#000 var(--pad),#000 calc(100% - var(--pad)),transparent);
+}
+.pills::-webkit-scrollbar{display:none}
+.pill{
+  flex:none;
+  height:35px;
+  padding:0 15px;
+  border:1px solid var(--line-2);
+  border-radius:999px;
+  font:500 13.5px/33px var(--sans);
+  letter-spacing:.015em;
+  white-space:nowrap;
+  color:var(--heading);
+  transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s,opacity .25s;
+}
+html[dir="rtl"] .pill{letter-spacing:0;font-size:13.5px}
+.pill:hover{border-color:var(--gold)}
+.pill[aria-current="true"]{
+  background:var(--pill-active-bg);
+  border-color:var(--pill-active-bg);
+  color:var(--pill-active-fg);
+  font-weight:600;
+}
+.pill:disabled{opacity:.35;cursor:default}
+
+/* ——— Editorial Intro ——— */
+.intro{text-align:center;padding:34px var(--pad) 2px}
+.intro h2{margin:0;font:500 italic 31px/1.15 var(--serif);color:var(--heading)}
+html[dir="rtl"] .intro h2{font-style:normal;font-weight:700;font-size:30px}
+.intro p{margin:8px auto 0;max-width:40ch;color:var(--muted);font-size:14px;line-height:1.6}
+
+/* ——— Menu Sections & Cards ——— */
+main{padding-bottom:48px}
+.results{margin:20px 0 0;font-size:13.5px;color:var(--muted)}
+.results[hidden]{display:none}
+.group{padding-top:42px;scroll-margin-top:calc(var(--sticky-h) + 6px)}
+.group[hidden],.sub[hidden],.item[hidden]{display:none}
+.group-head{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline;padding-bottom:6px}
+.group-num{font:500 italic 19px/1 var(--serif);color:var(--gold);font-variant-numeric:tabular-nums}
+html[dir="rtl"] .group-num{font-style:normal}
+.group-title{margin:0;font:600 33px/1.12 var(--serif);color:var(--heading);letter-spacing:-.005em}
+html[dir="rtl"] .group-title{letter-spacing:0;font-weight:700;font-size:31px}
+.group-intro{grid-column:2;margin:8px 0 0;max-width:54ch;color:var(--muted);font-size:14px;line-height:1.6}
+
+.sub{margin-top:22px}
+.sub-title{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin:0 0 4px;
+  font:600 11.5px/1.3 var(--sans);
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+html[dir="rtl"] .sub-title{letter-spacing:0;text-transform:none;font-size:13.5px}
+.sub-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),rgba(197,168,114,0) 88%);opacity:.65}
+html[dir="rtl"] .sub-title::after{background:linear-gradient(270deg,var(--gold),rgba(197,168,114,0) 88%)}
+
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr}
+.item{border-bottom:1px solid var(--line)}
+.item-btn{
+  display:grid;
+  grid-template-columns:96px 1fr;
+  gap:16px;
+  align-items:start;
+  width:100%;
+  padding:18px 0;
+  text-align:start;
+  border-radius:14px;
+  transition:background-color .25s;
+}
+html[data-theme="dark"] .item{border-bottom:0}
+html[data-theme="dark"] .items{gap:12px;padding-top:8px}
+html[data-theme="dark"] .item-btn{
+  background:var(--surface);
+  border:1px solid var(--line);
+  padding:14px;
+  border-radius:16px;
+}
+html[data-theme="dark"] .item-btn:hover{border-color:var(--line-2);background:var(--surface-elev)}
+
+.item-btn.no-img{grid-template-columns:1fr}
+.item-media{position:relative;width:96px;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--surface)}
+html[data-theme="dark"] .item-media{background:var(--bg)}
+.item-media img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.015);transition:opacity .5s var(--ease),transform .6s var(--ease)}
+.item-media img.is-loaded{opacity:1;transform:none}
+.no-img .item-media{display:none}
+.item-body{min-width:0;display:flex;flex-direction:column;gap:5px;padding-top:1px}
+.item-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.item-name{flex:1;min-width:0;font:600 20px/1.22 var(--serif);color:var(--ink)}
+html[dir="rtl"] .item-name{font-weight:700;font-size:19.5px;line-height:1.35}
+.item-price{flex:none;font:600 15px/1.2 var(--sans);color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.item-price small,.sheet-price small{font-size:.74em;letter-spacing:.08em;margin-inline-start:.28em;opacity:.86}
+html[dir="rtl"] .item-price small,html[dir="rtl"] .sheet-price small{letter-spacing:0;font-size:.8em}
+.item-desc{color:var(--muted);font-size:13.8px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item-btn:active{background:var(--tap-bg)}
+@media (hover:hover){
+  .item-btn:hover .item-media img.is-loaded{transform:scale(1.045)}
+  .item-btn:hover .item-name{color:var(--accent)}
+}
+
+.empty{padding:64px 0 24px;text-align:center}
+.empty[hidden]{display:none}
+.empty p{margin:0 0 18px;font:500 italic 23px/1.35 var(--serif);color:var(--heading)}
+html[dir="rtl"] .empty p{font-style:normal;font-weight:700}
+.btn-ghost{height:40px;padding:0 20px;border:1px solid var(--line-2);border-radius:999px;font-weight:500;font-size:14px;color:var(--heading);background:var(--surface)}
+
+/* ——— Footer ——— */
+.foot{background:var(--foot-bg);color:var(--foot-fg);border-top:1px solid rgba(197,168,114,.16);padding:54px var(--pad) calc(34px + env(safe-area-inset-bottom));text-align:center}
+.foot .mark{width:90px;height:90px;margin:0 auto;opacity:.95;color:var(--foot-fg)}
+.foot .sprig{margin:20px auto 22px}
+.foot-info{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px;color:rgba(250,248,243,.86)}
+.foot-info li{display:flex;align-items:center;justify-content:center;gap:9px}
+.foot-info svg{width:16px;height:16px;color:var(--gold);flex:none}
+.foot-info a{text-decoration:none;border-bottom:1px solid rgba(197,168,114,.45);padding-bottom:1px;transition:border-color .2s}
+.foot-info a:hover{border-color:var(--gold)}
+.ltr-num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.call{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:28px auto 0;min-height:52px;padding:0 26px;border-radius:999px;background:var(--gold);color:#0E1512;text-decoration:none;font:600 14.5px/1 var(--sans);letter-spacing:.03em;transition:transform .25s var(--ease),filter .25s}
+html[data-theme="light"] .call{background:#FAF8F3;color:#174532}
+.call:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.call svg{width:17px;height:17px}
+.call .call-num{font-weight:500;opacity:.82}
+.foot-note{margin:32px 0 0;font-size:12px;letter-spacing:.04em;color:rgba(250,248,243,.52)}
+html[dir="rtl"] .foot-note{letter-spacing:0}
+
+/* ——— Floating Delivery Button (Mobile, Menu View Only) ——— */
+.fab{
+  position:fixed;
+  inset-inline-end:16px;
+  bottom:calc(16px + env(safe-area-inset-bottom));
+  z-index:24;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  height:46px;
+  padding:0 18px;
+  border-radius:999px;
+  background:var(--pill-active-bg);
+  color:var(--pill-active-fg);
+  text-decoration:none;
+  font:600 13.5px/1 var(--sans);
+  letter-spacing:.02em;
+  box-shadow:0 12px 28px -10px rgba(0,0,0,.45),inset 0 0 0 1px rgba(197,168,114,.35);
+  opacity:0;
+  transform:translateY(16px);
+  pointer-events:none;
+  transition:opacity .35s var(--ease),transform .35s var(--ease),background-color .3s,color .3s;
+}
+.fab svg{width:16px;height:16px;color:currentColor}
+html[data-theme="light"] .fab svg{color:var(--gold)}
+.fab.is-on{opacity:1;transform:none;pointer-events:auto}
+
+/* ——— Item Detail Sheet ——— */
+.sheet{
+  width:100%;
+  max-width:100%;
+  max-height:92dvh;
+  margin:auto 0 0;
+  padding:0;
+  border:1px solid var(--line);
+  border-bottom:0;
+  border-radius:24px 24px 0 0;
+  background:var(--bg);
+  color:var(--ink);
+  overflow:auto;
+  overscroll-behavior:contain;
+}
+.sheet::backdrop{background:rgba(8,14,11,.65);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.sheet[open]{animation:sheet-up .4s var(--ease)}
+.sheet[open]::backdrop{animation:fade .3s ease}
+@keyframes sheet-up{from{transform:translateY(36px);opacity:0}}
+@keyframes fade{from{opacity:0}}
+.sheet-media{position:relative;aspect-ratio:3/2;background:var(--surface)}
+.sheet-media img{width:100%;height:100%;object-fit:cover}
+.sheet-media[hidden]{display:none}
+.sheet-close{
+  position:absolute;
+  top:12px;
+  inset-inline-end:12px;
+  z-index:2;
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--bar-bg);
+  color:var(--ink);
+  border:1px solid var(--line-2);
+  box-shadow:0 4px 14px -6px rgba(0,0,0,.4);
+}
+.sheet-close svg{width:15px;height:15px}
+.sheet-body{padding:24px 24px calc(28px + env(safe-area-inset-bottom));text-align:start}
+.sheet-cat{margin:0 0 8px;font:600 11.5px/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+html[dir="rtl"] .sheet-cat{letter-spacing:0;text-transform:none;font-size:13px}
+.sheet-name{margin:0;font:600 29px/1.14 var(--serif);color:var(--heading)}
+html[dir="rtl"] .sheet-name{font-weight:700;line-height:1.3}
+.sheet-desc{margin:14px 0 0;color:var(--muted);font-size:15px;line-height:1.7}
+.sheet-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.sheet-price{font:600 22px/1 var(--sans);color:var(--accent);font-variant-numeric:tabular-nums}
+.sheet-call{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  height:46px;
+  padding:0 20px;
+  border-radius:999px;
+  background:var(--pill-active-bg);
+  color:var(--pill-active-fg);
+  text-decoration:none;
+  font:600 14px/1 var(--sans);
+  letter-spacing:.02em;
+}
+.sheet-call svg{width:16px;height:16px}
+
+/* ——— Tablet & Desktop ——— */
+@media (min-width:760px){
+  :root{--pad:32px}
+  .bar-in{padding-top:12px;padding-bottom:12px;gap:10px}
+  .bar-nav{flex-direction:row-reverse;align-items:center;gap:18px}
+  .search{flex:0 0 272px}
+  .pills{
+    flex:1;
+    min-width:0;
+    margin:0;
+    padding:2px 16px 2px 0;
+    -webkit-mask:linear-gradient(90deg,#000 calc(100% - 24px),transparent);
+    mask:linear-gradient(90deg,#000 calc(100% - 24px),transparent);
+  }
+  html[dir="rtl"] .pills{
+    padding:2px 0 2px 16px;
+    -webkit-mask:linear-gradient(270deg,#000 calc(100% - 24px),transparent);
+    mask:linear-gradient(270deg,#000 calc(100% - 24px),transparent);
+  }
+  .intro{padding-top:46px}
+  .intro h2{font-size:36px}
+  .group{padding-top:58px}
+  .group-title{font-size:42px}
+  html[dir="rtl"] .group-title{font-size:38px}
+  .group-num{font-size:21px}
+  .items{grid-template-columns:1fr 1fr;column-gap:44px}
+  html[data-theme="dark"] .items{column-gap:20px;row-gap:16px}
+  .item-btn{grid-template-columns:108px 1fr;gap:18px;padding:20px 0}
+  html[data-theme="dark"] .item-btn{padding:16px}
+  .item-media{width:108px}
+  .item-name{font-size:21px}
+  .fab{display:none}
+  .sheet{max-width:540px;margin:auto;border:1px solid var(--line-2);border-radius:22px;max-height:88dvh}
+  .sheet[open]{animation:pop .32s var(--ease)}
+  @keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}}
+}
+@media (min-width:1060px){
+  .items{column-gap:64px}
+  html[data-theme="dark"] .items{column-gap:24px}
+}
+@media (max-width:440px){
+  .bar-brand-meta{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sprig" viewBox="0 0 112 16"><path d="M0 8h38M74 8h38" stroke="currentColor" stroke-width=".8" fill="none"/><path d="M53 8c-3.6-4.4-9.2-5.6-13-3.6C43.6 7 48.4 8 53 8Zm0 0c-3.6 4.4-9.2 5.6-13 3.6C43.6 9 48.4 8 53 8Zm6 0c3.6-4.4 9.2-5.6 13-3.6C68.4 7 63.6 8 59 8Zm0 0c3.6 4.4 9.2 5.6 13 3.6C68.4 9 63.6 8 59 8Z" stroke="currentColor" stroke-width=".8" fill="none"/><circle cx="56" cy="8" r="1.7" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.5 4.1-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.1 1.5v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14.7A8.2 8.2 0 0 1 9.3 3.8a8.2 8.2 0 1 0 10.9 10.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="cover" id="top">
+  <h1 class="sr-only" id="sr-brand">COFFEE EAT — Restaurant &amp; Café</h1>
+  <div class="cover-center">
+    <span class="mark" aria-hidden="true"></span>
+    <p class="cover-ar-brand">كوفي إيت · مطعم ومقهى</p>
+  </div>
+  <a class="cover-cue" id="discover-cue" href="#menu-start">
+    <span class="cover-cue-label" id="cue-label">Découvrir la Carte</span>
+    <span class="cover-cue-line" aria-hidden="true"></span>
+  </a>
+</header>
+
+<div class="menu-shell" id="menu-start">
+  <div class="bar" id="bar">
+    <div class="bar-in">
+      <div class="bar-top">
+        <a class="bar-brand" id="bar-brand" href="#top">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="bar-brand-text">
+            <span class="bar-brand-name" id="bar-brand-name">COFFEE EAT</span>
+            <span class="bar-brand-meta" id="bar-brand-meta">Sorecal - Bab Ezzouar · 11h30 – 23h00</span>
+          </span>
+        </a>
+        <div class="bar-actions">
+          <div class="lang-switch" role="group" id="lang-group" aria-label="Langue">
+            <button class="lang-btn" type="button" data-lang="fr" aria-pressed="true">FR</button>
+            <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false">عربي</button>
+          </div>
+          <button class="theme-btn" id="theme-toggle" type="button" aria-label="Basculer le thème">
+            <svg class="ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+            <svg class="ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="bar-nav">
+        <label class="search" role="search">
+          <span class="sr-only" id="sr-search">Rechercher dans la carte</span>
+          <svg class="search-ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="Rechercher un plat, une boisson…" autocomplete="off" spellcheck="false" enterkeyhint="search">
+          <button class="search-clear" id="q-clear" type="button" aria-label="Effacer la recherche" hidden><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+        </label>
+        <nav class="pills" id="pills" aria-label="Catégories"></nav>
+      </div>
+    </div>
+  </div>
+
+  <section class="intro" aria-labelledby="intro-title">
+    <h2 id="intro-title">La Carte</h2>
+    <p id="intro-sub">Cuisine généreuse, pizzas napolitaines, desserts maison et boissons signature.</p>
+  </section>
+
+  <main class="wrap" id="menu">
+    <p class="results" id="results" role="status" aria-live="polite" hidden></p>
+    <div id="groups"></div>
+    <div class="empty" id="empty" hidden>
+      <p id="empty-msg">Aucun résultat pour cette recherche.</p>
+      <button class="btn-ghost" id="empty-reset" type="button">Voir toute la carte</button>
+    </div>
+  </main>
+</div>
+
+<footer class="foot" id="contact">
+  <span class="mark" aria-hidden="true"></span>
+  <svg class="sprig" aria-hidden="true"><use href="#i-sprig"/></svg>
+  <ul class="foot-info">
+    <li><svg aria-hidden="true"><use href="#i-pin"/></svg><a id="foot-addr" href="https://maps.google.com/?q=36.73276,3.18897" target="_blank" rel="noopener">Sorecal - Bab Ezzouar</a></li>
+    <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span id="foot-hours">11h30 – 23h00</span></li>
+    <li><svg aria-hidden="true"><use href="#i-ig"/></svg><a id="foot-ig" href="https://www.instagram.com/coffeeat_dz/" target="_blank" rel="noopener">@coffeeat_dz</a></li>
+  </ul>
+  <a class="call" id="call" href="tel:+213770073910">
+    <svg aria-hidden="true"><use href="#i-phone"/></svg>
+    <span id="call-label">Livraison</span>
+    <span class="call-num ltr-num" id="call-num">0770 073 910</span>
+  </a>
+  <p class="foot-note" id="foot-note">© 2026 COFFEE EAT · Prix en dinars algériens (DA)</p>
+</footer>
+
+<a class="fab" id="fab" href="tel:+213770073910" aria-label="Appeler pour une livraison">
+  <svg aria-hidden="true"><use href="#i-phone"/></svg>
+  <span id="fab-label">Livraison</span>
+</a>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-name">
+  <button class="sheet-close" id="sheet-close" type="button" aria-label="Fermer"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  <div class="sheet-media" id="sheet-media"><img id="sheet-img" alt="" width="828" height="552"></div>
+  <div class="sheet-body">
+    <p class="sheet-cat" id="sheet-cat"></p>
+    <h3 class="sheet-name" id="sheet-name"></h3>
+    <p class="sheet-desc" id="sheet-desc"></p>
+    <div class="sheet-foot">
+      <span class="sheet-price" id="sheet-price"></span>
+      <a class="sheet-call" id="sheet-call" href="tel:+213770073910">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        <span id="sheet-call-label">Commander</span>
+      </a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+/* ============================================================================
+   CONFIG — Gestion en direct via Google Sheets (FR & AR) :
+   1. Importez coffee-eat-menu.csv dans Google Sheets.
+   2. Fichier → Partager → Publier sur le Web → (feuille) → CSV → Publier.
+   3. Collez l'URL obtenue dans googleSheetCsvUrl ci-dessous.
+   Colonnes : category,category_ar,name,name_ar,description,description_ar,price,image_url,available
+   Colonne "available" : "non" masque l'article instantanément.
+   ========================================================================== */
+const CONFIG = { brandName: "COFFEE EAT", phone: "0770 073 910", googleSheetCsvUrl: "" };
+
+/* Menu bilingue intégré (identique à coffee-eat-menu.csv) — actif par défaut / secours. */
+const FALLBACK_CSV = `category,category_ar,name,name_ar,description,description_ar,price,image_url,available
+Entrées & Plats / Nos Entrées,المقبلات والأطباق / مقبلاتنا,Salade Méchouia,سلطة مشوية,"Poivrons, tomates et piments grillés, assaisonnés à l’huile d’olive.",فلفل وطماطم وفلفل حار مشوي، متبل بزيت الزيتون البكر.,400,assets/salade-mechouia.jpg,oui
+Entrées & Plats / Nos Entrées,المقبلات والأطباق / مقبلاتنا,Salade César,سلطة سيزر بالدجاج,"Salade fraîche, émincés de poulet, fromage cheddar râpé, croûtons dorés, accompagnée de notre sauce César maison.",خس طازج، شرائح دجاج، جبن شيدر مبشور وخبز محمص ذهبي، تقدم مع صلصة سيزر المحضرة منزلياً.,800,assets/salade-cesar.jpg,oui
+Entrées & Plats / Nos Entrées,المقبلات والأطباق / مقبلاتنا,Salade César au saumon,سلطة سيزر بالسلمون,"Salade fraîche, saumon, fromage cheddar râpé, croûtons dorés, accompagnée de notre sauce César maison.",خس طازج، سلمون، جبن شيدر مبشور وخبز محمص ذهبي، تقدم مع صلصة سيزر المحضرة منزلياً.,1200,assets/salade-cesar-au-saumon.jpg,oui
+Entrées & Plats / Nos Plats,المقبلات والأطباق / أطباقنا الرئيسية,Bœuf Fondant Coffee Eat,لحم بقري طري على طريقة كوفي إيت,"Paleron de bœuf braisé longuement jusqu’à devenir fondant, accompagné d’une purée crémeuse, d’épinards sautés, d’un jus de bœuf réduit et d’allumettes de pommes de terre croustillantes, relevé d’une huile de persil.",قطعة لحم بقري مطهوة ببطء حتى تذوب طراوة، تقدم مع بطاطس مهروسة كريمية، سبانخ مقلية، مرق لحم مركز وأعواد بطاطس مقرمشة مع لمسة زيت البقدونس.,1900,assets/boeuf-fondant-coffee-eat.jpg,oui
+Entrées & Plats / Nos Plats,المقبلات والأطباق / أطباقنا الرئيسية,Cordon Bleu Poulet Fumé & Gruyère,كوردون بلو بالدجاج المدخن والغرويير,"Un filet de poulet farci au gruyère fondant et au poulet fumé, délicatement cuit au four pour une texture légère et savoureuse. Servi avec une sauce onctueuse maison. Accompagnement au choix.",فيليه دجاج محشو بجبن الغرويير الذائب والدجاج المدخن، مخبوز بعناية في الفرن لقوام خفيف وشهي، يقدم مع صلصة منزلية كريمية ومرافق من اختياركم.,1500,assets/cordon-bleu-poulet-fume-gruyere.jpg,oui
+Suggestions du Jour / Entrées du Jour,اقتراحات اليوم / مقبلات اليوم,Planche de Fromages & Charcuterie,لوح الأجبان واللحوم الباردة,"Une sélection généreuse de fromages à pâte molle et affinés, accompagnés de fines tranches de charcuterie, d’olives marinées, de tomates cerises, de roquette et de fruits frais de saison. Un assortiment gourmand à partager.",تشكيلة سخية من الأجبان الطرية والمعتقة، تقدم مع شرائح رفيعة من اللحوم الباردة، زيتون متبل، طماطم كرزية، جرجير وفواكه موسمية طازجة للمشاركة.,2000,assets/planche-de-fromages-charcuterie.jpg,oui
+Suggestions du Jour / Entrées du Jour,اقتراحات اليوم / مقبلات اليوم,Croquettes de risotto et fruits de mer,كروكيت الريزوتو وفواكه البحر,"Croquettes de risotto safrané aux calamars et crevettes, croustillantes dehors, fondantes dedans, sur un coulis de poivron rouge rôti, crème citronnée et basilic.",كروكيت ريزوتو بالزعفران مع الكالاماري والجمبري، مقرمشة من الخارج وطرية من الداخل، تقدم على صلصة الفلفل الأحمر المشوي والكريمة بالليمون والريحان.,1000,assets/croquettes-de-risotto-et-fruits-de-mer.jpg,oui
+Suggestions du Jour / Entrées du Jour,اقتراحات اليوم / مقبلات اليوم,Soupe de légumes & duo de bourek mixte,حساء الخضار مع ثنائي البوراك المشكل,"Une soupe de légumes de saison et savoureuse, accompagnée de deux bourek dorés et croustillants, roulés en cigares.",حساء خضار موسمي شهي، يقدم مع قطعتين من البوراك الذهبي المقرمش الملفوف.,1000,assets/soupe-de-legumes-duo-de-bourek-mixte.jpg,oui
+Suggestions du Jour / Entrées du Jour,اقتراحات اليوم / مقبلات اليوم,Salade mozzarella burrata,سلطة موزاريلا بوراتا,"Burrata crémeuse, tomates cerises, roquette fraîche et pesto maison. Simple, authentique, délicieuse.",جبنة بوراتا كريمية، طماطم كرزية، جرجير طازج وصلصة بيستو منزلية، بسيطة وأصيلة وشهية.,1200,assets/salade-mozzarella-burrata.jpg,oui
+Suggestions du Jour / Plats du Jour,اقتراحات اليوم / أطباق اليوم,Paella Fruits de Mer,باييلا فواكه البحر,"Savoureuse paella garnie de crevettes, seiche, palourdes et dorade, mijotée avec un riz parfumé aux épices et aux saveurs méditerranéennes.",باييلا شهية غنية بالجمبري والحبار والمحار وسمك الدوراد، مطهوة مع أرز معطر بالتوابل والنكهات المتوسطية.,2400,assets/paella-fruits-de-mer.jpg,oui
+Suggestions du Jour / Plats du Jour,اقتراحات اليوم / أطباق اليوم,Plancha Mix Grill,بلانشا مشاوي مشكلة,"Une généreuse planche de grillades : steak haché mariné, cuisse de poulet désossée marinée, brochettes de bœuf et de poulet, 2 merguez, accompagnés de frites, salade fraîche. Sauces : Aioli à l’ail confit / Hot-honey Mayonnaise.",تشكيلة سخية من المشاوي تضم شريحة لحم مفروم متبل، فخذ دجاج مخلي متبل، أسياخ لحم بقري ودجاج وقطعتين من المرقاز، تقدم مع بطاطس مقلية وسلطة طازجة وصلصة أيولي بالثوم المعتق ومايونيز بالعسل الحار.,2400,assets/plancha-mix-grill.jpg,oui
+Pizzas / Charcuterie Artisanale,البيتزا / بيتزا اللحوم المدخنة الحرفية,La planche,بيتزا لا بلانش,"Base tomate, mozzarella, pepperoni et chorizo de bœuf grillés ; à la sortie du four, poulet fumé, roquette et pesto.",صلصة طماطم، موزاريلا، بيبروني وتشوريذو بقري مشوي، وتزين بعد خروجها من الفرن بالدجاج المدخن والجرجير وصلصة البيستو.,2000,assets/la-planche.jpg,oui
+Pizzas / Charcuterie Artisanale,البيتزا / بيتزا اللحوم المدخنة الحرفية,Regina,بيتزا ريجينا,"Base tomate, mozzarella, charcuterie de dinde artisanale, champignons frais, olives noires.",صلصة طماطم، موزاريلا، شرائح ديك رومي حرفية، فطر طازج وزيتون أسود.,1500,assets/regina.jpg,oui
+Pizzas / Charcuterie Artisanale,البيتزا / بيتزا اللحوم المدخنة الحرفية,Chorizo piccante,بيتزا تشوريذو حار بالعسل,"Base tomate, mozzarella, cheddar, chorizo de bœuf, oignons rouges, olives noires, filet de miel.",صلصة طماطم، موزاريلا، شيدر، تشوريذو بقري، بصل أحمر، زيتون أسود وخيط من العسل.,1400,assets/chorizo-piccante.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Crevettes,بيتزا الجمبري,"Base sauce tomate, mozzarella, crevettes, herbes de Provence.",صلصة طماطم، موزاريلا، جمبري وأعشاب بروفانس العطرية.,1200,assets/pizza-crevettes.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Margherita,بيتزا مارغريتا,"Sauce tomate, cheddar, mozzarella.",صلصة طماطم، جبن شيدر وموزاريلا.,700,assets/pizza-margherita.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Légumes grillés,بيتزا الخضار المشوية,"Tomate, mozza, légumes grillés.",صلصة طماطم، موزاريلا وخضار مشوية.,750,assets/pizza-legumes-grilles.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Forestière,بيتزا فوريستيير بالفطر,"Tomate, cheddar, mozza, champignons frais.",صلصة طماطم، جبن شيدر، موزاريلا وفطر طازج.,850,assets/pizza-forestiere.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Tonno,بيتزا التونة,"Sauce tomate, cheddar, mozzarella, thon.",صلصة طماطم، جبن شيدر، موزاريلا وتونة.,1000,assets/pizza-tonno.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Orientale,بيتزا شرقية,"Sauce tomate, cheddar, mozzarella, œuf, merguez maison.",صلصة طماطم، جبن شيدر، موزاريلا، بيض ومرقاز منزلي.,900,assets/pizza-orientale.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Viande hachée,بيتزا اللحم المفروم,"Sauce tomate, cheddar, mozzarella, viande hachée.",صلصة طماطم، جبن شيدر، موزاريلا ولحم مفروم.,900,assets/pizza-viande-hachee.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza Poulet Rouge,بيتزا الدجاج بالصلصة الحمراء,"Sauce tomates, cheddar, mozza, poulet.",صلصة طماطم، جبن شيدر، موزاريلا ودجاج.,1000,assets/pizza-poulet-rouge.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Pizza 4 Fromages,بيتزا الأجبان الأربعة,"Tomate, cheddar, gouda, gruyère, mozza.",صلصة طماطم، شيدر، غودا، غرويير وموزاريلا.,1100,assets/pizza-4-fromages.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Calzone poulet,كالزوني الدجاج,"Tomate, cheddar, mozza, poulet.",صلصة طماطم، جبن شيدر، موزاريلا ودجاج.,900,assets/calzone-poulet.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Calzone Viande hachée,كالزوني اللحم المفروم,"Tomate, cheddar, mozza, viande hachée.",صلصة طماطم، جبن شيدر، موزاريلا ولحم مفروم.,900,assets/calzone-poulet.jpg,oui
+Pizzas / Base Tomate,البيتزا / بيتزا بصلصة الطماطم,Supplément Bordure Fromage,إضافة أطراف محشوة بالجبن,Une croûte fondante au fromage pour encore plus de plaisir à chaque bouchée.,أطراف عجينة محشوة بالجبن الذائب لمزيد من المتعة في كل قضمة.,200,assets/supplement-bordure-fromage.jpg,oui
+Pizzas / Base Crème Fraîche,البيتزا / بيتزا بالكريمة الطازجة,Pizza Chèvre miel,بيتزا جبن الماعز والعسل,"Base crème, fromage de chèvre fondant, éclats de noix croquantes et filet de miel doux.",قاعدة كريمة، جبن ماعز ذائب، قطع جوز مقرمشة وخيط من العسل الصافي.,1200,assets/pizza-chevre-miel.jpg,oui
+Pizzas / Base Crème Fraîche,البيتزا / بيتزا بالكريمة الطازجة,Pizza au Saumon,بيتزا السلمون المدخن,"Base crème légère, mozzarella, saumon fumé, citron.",قاعدة كريمة خفيفة، موزاريلا، سلمون مدخن ولمسة ليمون.,1400,assets/pizza-au-saumon.jpg,oui
+Pizzas / Base Crème Fraîche,البيتزا / بيتزا بالكريمة الطازجة,Pizza Poulet crème,بيتزا الدجاج بالكريمة,"Crème fraîche, cheddar, mozza, poulet.",كريمة طازجة، جبن شيدر، موزاريلا ودجاج.,1000,assets/pizza-poulet-rouge.jpg,oui
+Pizzas / Base Crème Fraîche,البيتزا / بيتزا بالكريمة الطازجة,Pizza 4 Fromages,بيتزا الأجبان الأربعة,"Tomate, cheddar, gouda, gruyère, mozza.",صلصة طماطم، شيدر، غودا، غرويير وموزاريلا.,1100,assets/pizza-4-fromages.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Pizza Spinacci,بيتزا السبانخ بالدجاج والجوز,"Base de crème d’épinards, garnie de tomates cerises, fromage cheddar, noix croquantes, émincés de poulet et un soupçon d’herbes de Provence pour une touche aromatique et originale.",قاعدة كريمة السبانخ، طماطم كرزية، جبن شيدر، جوز مقرمش، شرائح دجاج ولمسة من أعشاب بروفانس لنكهة عطرية مبتكرة.,1000,assets/pizza-spinacci.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Burrata Beef crème champignons,بيتزا بوراتا ولحم بقري بكريمة الفطر,"Pizza à base de crème de champignons et mozzarella, garnie d’une burrata entière, de fines lamelles de bœuf grillé, de champignons sautés, de basilic frais et d’une touche de pesto. Une alliance généreuse entre onctuosité, caractère et saveurs italiennes.",بيتزا بقاعدة كريمة الفطر والموزاريلا، تعلوها بوراتا كاملة، شرائح رفيعة من اللحم البقري المشوي، فطر مقلي، ريحان طازج ولمسة بيستو تجمع بين القوام الكريمي والنكهات الإيطالية.,1800,assets/burrata-beef-creme-champignons.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Pizza fruits de mer,بيتزا فواكه البحر,"Sauce tomate, mozzarella, crevettes, calamars, moules, olives noires et citron. Une pizza généreuse aux saveurs iodées et méditerranéennes.",صلصة طماطم، موزاريلا، جمبري، كالاماري، بلح البحر، زيتون أسود وليمون، بيتزا سخية بنكهات بحرية متوسطية.,2000,assets/pizza-fruits-de-mer.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Pizza Saumon base Pesto,بيتزا السلمون بصلصة البيستو,"Base pesto, mozzarella fondante, saumon, tomates cerises et une touche de parmesan. Après cuisson, quelques feuilles de roquette et un filet d’huile d’olive.",قاعدة بيستو، موزاريلا ذائبة، سلمون، طماطم كرزية ولمسة بارميزان، تزين بعد الخبز بأوراق الجرجير وزيت الزيتون.,1600,assets/pizza-saumon-base-pesto.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Pizza Burrata artisanale Sauce Verde,بيتزا بوراتا حرفية بالصلصة الخضراء,"Base crème aux épinards, mozzarella burrata, sauce pesto & tomates cerises.",قاعدة كريمة بالسبانخ، موزاريلا بوراتا، صلصة بيستو وطماطم كرزية.,1300,assets/pizza-burrata-artisanale-sauce-verde.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Pizza Burrata artisanale Sauce Rouge,بيتزا بوراتا حرفية بالصلصة الحمراء,"Base sauce tomate, mozzarella burrata, sauce pesto & tomates cerises.",قاعدة صلصة طماطم، موزاريلا بوراتا، صلصة بيستو وطماطم كرزية.,1300,assets/pizza-burrata-artisanale-sauce-rouge.jpg,oui
+Pizzas / Signature,البيتزا / بيتزا الشيف الخاصة,Burrata Beef,بيتزا بوراتا ولحم بقري مشوي,"Pizza à la tomate et mozzarella, burrata entière, fines lamelles de bœuf grillé, basilic frais et citron vert. Une recette inspirée des saveurs italiennes, alliant onctuosité, caractère et fraîcheur.",بيتزا بالطماطم والموزاريلا مع بوراتا كاملة، شرائح رفيعة من اللحم البقري المشوي، ريحان طازج وليمون أخضر لنكهة إيطالية تجمع بين الانتعاش والغنى.,1800,assets/burrata-beef.jpg,oui
+Pâtes,الباستا,Penne Pesto,بيني بصلصة البيستو,"Penne enrobées d'un pesto parfumé au basilic et aux pignons de pin, généreusement relevées de parmesan, pour une assiette gourmande et généreuse.",معكرونة بيني مغلفة بصلصة البيستو المعطرة بالريحان والصنوبر ومزينة بجبن البارميزان السخي.,900,assets/penne-pesto.jpg,oui
+Pâtes,الباستا,Penne Pesto Chicken,بيني بالدجاج والبيستو,"Penne enrobées d'un pesto parfumé au basilic, parmesan, pour une assiette crémeuse et généreuse.",معكرونة بيني مغلفة بصلصة البيستو بالريحان والبارميزان مع قطع الدجاج لطبق كريمي وسخي.,1400,assets/penne-pesto-chicken.jpg,oui
+Pâtes,الباستا,Lasagne bolognaise,لازانيا بولونيز,"Des couches de pâtes fraîches maison, généreusement garnies d’une sauce bolognaise mijotée à base de viande hachée et de tomates, nappées de béchamel et gratinées à la mozzarella.",طبقات من عجينة الباستا الطازجة المحضرة منزلياً، محشوة بصلصة البولونيز المطهوة ببطء مع اللحم المفروم والطماطم، مغطاة بالبشاميل ومحمرة بالموزاريلا.,1400,assets/lasagne-bolognaise.jpg,oui
+Pâtes,الباستا,Tagliatelles Saumon,تالياتيلي بالسلمون,"Tagliatelles nappées d'une sauce onctueuse au saumon et au parmesan, pour une expérience raffinée et savoureuse.",شرائط تالياتيلي مغمورة بصلصة كريمية ناعمة بالسلمون وجبن البارميزان لتجربة راقية وشهية.,1500,assets/tagliatelles-saumon.jpg,oui
+Pâtes,الباستا,Spaghetti à la Bolognaise,سباغيتي بولونيز,"Pâtes nappées d'une sauce bolognaise mijotée longuement et relevées de parmesan. Une recette authentique, savoureuse et pleine de caractère.",معكرونة سباغيتي بصلصة البولونيز المطهوة على نار هادئة مع رشة بارميزان، وصفة أصيلة وغنية بالنكهة.,1000,assets/spaghetti-a-la-bolognaise.jpg,oui
+Pâtes,الباستا,Tagliatelles Poulet & Champignons — La Forestière,تالياتيلي بالدجاج والفطر,"Une recette généreuse et crémeuse de tagliatelles, mariant poulet tendre et champignons fondants, relevée de parmesan, pour un plat réconfortant et savoureux.",وصفة كريمية سخية من التالياتيلي تجمع بين الدجاج الطري والفطر الذائب مع جبن البارميزان.,1000,assets/tagliatelles-poulet-champignons-la-forestiere.jpg,oui
+Pâtes,الباستا,Penne aux 4 Fromages,بيني بالأجبان الأربعة,"Ces penne sont nappées d’un mélange onctueux de quatre fromages. Un plat riche, fondant et réconfortant, parfait pour les amateurs de fromage.",معكرونة بيني مغمورة بمزيج كريمي من أربعة أجبان فاخرة، طبق غني وذائب لعشاق الجبن.,1000,assets/penne-aux-4-fromages.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Panuzzo Italien,بانوزو إيطالي,"Pain à pizza artisanal, doré au four, généreusement garni de charcuterie artisanale de dinde, mozzarella fondante, tomates séchées, roquette fraîche et pesto au basilic.",خبز بيتزا حرفي محمر في الفرن، محشو بسخاء بشرائح الديك الرومي الحرفية، موزاريلا ذائبة، طماطم مجففة، جرجير طازج وبيستو بالريحان.,1000,assets/panuzzo-italien.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Fish Burger,برغر السمك المقرمش,"Filet de poisson croustillant, salade fraîche, fromage fondant, sauce tartare et sauce vierge, le tout dans un pain burger moelleux et légèrement toasté.",فيليه سمك مقرمش، خس طازج، جبن ذائب، صلصة تارتار وصلصة فييرج داخل خبز برغر طري ومحمص قليلاً.,1000,assets/fish-burger.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Big Burger,بيغ برغر,"120g de viande grillée, sauce maison, fromage fondant, oignons caramélisés et crudités, servi dans un pain brioché avec des frites fraîches.",120 غ من اللحم البقري المشوي، صلصة منزلية، جبن ذائب، بصل مكرمل وخضار طازجة داخل خبز البريوش، يقدم مع بطاطس مقلية طازجة.,750,assets/big-burger.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Sandwich merguez maison,سندويش مرقاز منزلي,"Pain frais garni de merguez maison grillées, crudités, fromage frais et cheddar fondant, servi avec des frites fraîches.",خبز طازج محشو بالمرقاز المنزلي المشوي، خضار طازجة، جبن طري وشيدر ذائب، يقدم مع بطاطس مقلية طازجة.,750,assets/sandwich-merguez-maison.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Sandwich viande,سندويش اللحم المشوي,"Pain garni de viande grillée, crudités, fromage frais et cheddar fondant, servi avec des frites fraîches.",خبز محشو باللحم المشوي، خضار طازجة، جبن طري وشيدر ذائب، يقدم مع بطاطس مقلية طازجة.,750,assets/sandwich-viande.jpg,oui
+Sandwichs & Burgers,السندويشات والبرغر,Sandwich au poulet,سندويش الدجاج المشوي,"Pain moelleux garni de poulet grillé, crudités, fromage frais et cheddar fondant, servi avec des frites fraîches.",خبز طري محشو بالدجاج المشوي، خضار طازجة، جبن طري وشيدر ذائب، يقدم مع بطاطس مقلية طازجة.,750,assets/sandwich-au-poulet.jpg,oui
+Desserts,الحلويات,Cheesecake Passion Intense,تشيز كيك باشن إنتنس,"Un cheesecake onctueux au chocolat et à la noisette, sur une base biscuitée au cacao, sublimé par une ganache au chocolat noir et un cœur acidulé au fruit de la passion. Une chantilly chocolatée, une orange grillée et un gel de fruits exotiques viennent parfaire cet équilibre entre gourmandise et fraîcheur.",تشيز كيك كريمي بالشوكولاتة والبندق على قاعدة بسكويت بالكاكاو، مغطى بغاناش الشوكولاتة الداكنة وقلب منعش من فاكهة الباشن، مع كريمة شانتيي بالشوكولاتة وبرتقال مشوي وهلام الفواكه الاستوائية.,600,assets/cheesecake-passion-intense-portion.jpg,oui
+Desserts,الحلويات,Fleur de cerises,زهرة الكرز,"Un biscuit moelleux, surmonté d’une crème légère et onctueuse, sublimé par une délicate fleur fruitée aux notes acidulées.",بسكويت طري تعلوه كريمة خفيفة وناعمة، مزين بلمسة فاكهية رقيقة بنفحات الكرز المنعشة.,500,assets/fleur-de-cerises.jpg,oui
+Desserts,الحلويات,Douceur Exotique,حلاوة استوائية,"Un biscuit doré et aérien, couronné d’une crème légère et d’un nappage passion, alliant fraîcheur, douceur et exotisme.",بسكويت ذهبي خفيف تعلوه كريمة ناعمة وطبقة من فاكهة الباشن تجمع بين الانتعاش والنعومة.,500,assets/douceur-exotique.jpg,oui
+Desserts,الحلويات,Tartelette aux myrtilles,تارتليت التوت الأزرق,"Une pâte sablée croustillante, une crème délicatement onctueuse et des myrtilles aux notes fruitées et acidulées. Une création raffinée, sublimée par quelques touches de feuille d’or.",عجينة سابليه مقرمشة، كريمة ناعمة وتوت أزرق بنفحات فاكهية منعشة، مزينة بلمسات رقيقة من ورق الذهب.,600,assets/tartelette-aux-myrtilles.jpg,oui
+Desserts,الحلويات,Cheesecake Rose & Cerise,تشيز كيك الورد والكرز,"Un cheesecake onctueux aux délicates notes florales de rose, sublimé par un cœur fondant à la cerise et un biscuit croustillant. Un équilibre raffiné entre douceur et fraîcheur.",تشيز كيك كريمي بنفحات الورد الرقيقة، مع قلب ذائب من الكرز وقاعدة بسكويت مقرمشة في توازن راقٍ بين الحلاوة والانتعاش.,600,assets/cheesecake-rose-cerise.jpg,oui
+Desserts,الحلويات,Fondant au chocolat - Glace vanille,فوندان الشوكولاتة مع آيس كريم الفانيليا,"Cœur coulant au chocolat servi chaud, accompagné d’une boule de glace vanille.",كيك شوكولاتة بقلب سائل يقدم ساخناً مع كرة من آيس كريم الفانيليا.,600,assets/fondant-au-chocolat-glace-vanille.jpg,oui
+Desserts,الحلويات,Mousse au chocolat,موس الشوكولاتة الداكنة,"Une mousse onctueuse et aérienne au chocolat noir, intensément gourmande pour une fin de repas parfaite.",موس كريمي خفيف بالشوكولاتة الداكنة الغنية لختام مثالي لوجبتكم.,500,assets/mousse-au-chocolat.jpg,oui
+Desserts,الحلويات,Crème brûlée,كريم بروليه بالفانيليا,"Crème onctueuse à la vanille, surmontée d’une fine croûte de sucre roux caramélisé.",كريمة ناعمة بالفانيليا تعلوها طبقة رقيقة مقرمشة من السكر البني المكرمل.,400,assets/creme-brulee.jpg,oui
+Desserts,الحلويات,Gratin chocolat & cerises avec boule de glace,غراتان الشوكولاتة والكرز مع الآيس كريم,"Cœur fondant au chocolat délicatement gratiné, sublimé par la fraîcheur acidulée des cerises. Une création intensément gourmande où la richesse du cacao rencontre la douceur fruitée pour une fin de repas irrésistible.",قلب شوكولاتة ذائب ومخبوز برقة مع انتعاش الكرز وكرة آيس كريم، حيث يلتقي غنى الكاكاو بحلاوة الفاكهة.,600,assets/gratin-chocolat-cerises-avec-boule-de-glace.jpg,oui
+Desserts,الحلويات,Tiramisu café,تيراميسو القهوة,"Crème mascarpone légère, biscuit imbibé au café.",كريمة ماسكاربوني خفيفة مع طبقات بسكويت مشربة بالقهوة.,500,assets/tiramisu-cafe.jpg,oui
+Desserts,الحلويات,Brownies maison,براونيز منزلي بالجوز,Gâteau fondant au chocolat avec éclats de noix.,كيك شوكولاتة طري وغني مع قطع الجوز المقرمشة.,400,assets/brownies-maison.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Cheesecake Passion Intense,تشيز كيك باشن إنتنس بالحجم الكامل,"Un cheesecake onctueux au chocolat et à la noisette, sur une base biscuitée au cacao, sublimé par une ganache au chocolat noir et un cœur acidulé au fruit de la passion. Une chantilly chocolatée, une orange grillée et un gel de fruits exotiques viennent parfaire cet équilibre entre gourmandise et fraîcheur.",تشيز كيك كريمي بالشوكولاتة والبندق على قاعدة بسكويت بالكاكاو، مغطى بغاناش الشوكولاتة الداكنة وقلب منعش من فاكهة الباشن، مع كريمة شانتيي بالشوكولاتة وبرتقال مشوي وهلام الفواكه الاستوائية.,2500,assets/cheesecake-passion-intense.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Cheesecake Citron & Basilic séchés,تشيز كيك الليمون والريحان المجفف,"Une base biscuitée croustillante, surmontée d’une mousse cheesecake onctueuse et délicatement citronnée. Le tout sublimé par un cœur fondant au citron, une chantilly légère et des notes fraîches de basilic. Un équilibre parfait entre douceur, fraîcheur et acidité.",قاعدة بسكويت مقرمشة تعلوها موس تشيز كيك كريمية بنكهة الليمون الرقيقة وقلب ليمون ذائب مع شانتيي خفيفة ونفحات الريحان المنعشة.,2500,assets/cheesecake-citron-basilic-seches.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,"Cheesecake Figue, Noix, Miel & Fleur d’Oranger",تشيز كيك التين والجوز والعسل وزهر البرتقال,"Une création raffinée qui marie la douceur du cheesecake à la fraîcheur des figues de saison. Sa texture onctueuse et fondante est délicatement parfumée à la fleur d’oranger, apportant une note florale subtile et élégante. Le miel vient enrichir l’ensemble de ses arômes chaleureux, tandis que les éclats de noix ajoutent une touche croquante irrésistible. Décoré de généreux quartiers de figues fraîches, ce dessert offre un équilibre parfait entre gourmandise, fraîcheur et authenticité méditerranéenne.",إبداع راقٍ يجمع بين نعومة التشيز كيك وانتعاش التين الموسمي، معطر بماء زهر البرتقال والعسل الدافئ وقطع الجوز المقرمشة ومزين بشرائح التين الطازج.,2200,assets/cheesecake-figue-noix-miel-fleur-doranger.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Pavlova Fraises (8 Personnes),بافلوفا الفراولة لـ 8 أشخاص,"Une pavlova légère et gourmande composée d’une meringue croustillante et fondante, garnie d’une crème onctueuse et d’un généreux mélange de fraises fraîches et de cerises juteuses. Un dessert raffiné, frais et fruité, réalisé artisanalement pour les amateurs de douceurs élégantes.",بافلوفا خفيفة وشهية من الميرانغ المقرمش والطري، محشوة بكريمة ناعمة ومزيج سخي من الفراولة الطازجة والكرز العصير، محضرة يدوياً.,4500,assets/pavlova-fraises-8-personnes.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Tarte Saint-Honoré,تارت سانت أونوريه,"Une création pâtissière d’exception composée d’une base croustillante, garnie d’une crème légère à la vanille et surmontée de choux délicatement caramélisés. Un grand classique de la pâtisserie française, alliant finesse, gourmandise et élégance.",إبداع حلواني فاخر يتكون من قاعدة مقرمشة وكريمة فانيليا خفيفة تعلوها كرات الشو المكرملة برقة، من روائع الحلويات الفرنسية الكلاسيكية.,4500,assets/tarte-saint-honore.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Entremet façon Saint-Honoré,أنتروبيه على طريقة سانت أونوريه,"Délicat entremet inspiré du grand classique français, associant une mousse vanille onctueuse, un cœur caramel beurre salé et un croustillant gourmand. Le tout est sublimé par des choux garnis d’une crème légère à la vanille, coiffés d’un caramel brillant pour une finition élégante et raffinée.",حلوى راقية مستوحاة من الكلاسيكية الفرنسية، تجمع بين موس الفانيليا الكريمي وقلب الكراميل بالزبدة المملحة وطبقة مقرمشة مع كرات الشو المغطاة بالكراميل اللامع.,4500,assets/entremet-facon-saint-honore.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Cheesecake Tiramisu,تشيز كيك تيراميسو,"Un cheesecake onctueux inspiré du célèbre tiramisu italien, mêlant une crème légère au mascarpone et à la vanille sur un biscuit croustillant. Délicatement poudré de cacao et sublimé par des éclats de chocolat, il offre un équilibre parfait entre douceur, gourmandise et notes de café.",تشيز كيك كريمي مستوحى من التيراميسو الإيطالي الشهير، يمزج كريمة الماسكاربوني والفانيليا على بسكويت مقرمش، مرشوش بالكاكاو ورقائق الشوكولاتة مع نفحات القهوة.,4000,assets/cheesecake-tiramisu.jpg,oui
+Gâteaux & Entremets,الكعك الكامل والحلويات الفاخرة,Fraisier Signature,فريزييه الفراولة الخاص,"Génoise légère, crème onctueuse à la vanille et généreuses fraises fraîches. Un gâteau raffiné et équilibré, décoré à la main avec une finition délicate et florale.",جينواز خفيف، كريمة فانيليا ناعمة وحبات فراولة طازجة سخية، كعكة راقية ومتوازنة مزينة يدوياً بلمسة زهرية أنيقة.,4000,assets/fraisier-signature.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Paname,بانام,"Un cocktail exotique mêlant mangue, ananas, fruit de la passion et citron frais.",كوكتيل استوائي يمزج المانجو والأناناس وفاكهة الباشن والليمون الطازج.,600,assets/paname.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Pomme d’Arabica,تفاح أرابيكا,"Pomme et poire délicatement fruitées, relevées par l’intensité du café. Un cocktail frais, gourmand et surprenant.",مزيج فاكهي رقيق من التفاح والإجاص معزز بقوة القهوة، كوكتيل منعش ومفاجئ.,600,assets/pomme-darabica.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Rose Coco Crème,روز كوكو كريم,"Un mélange gourmand de purée de rose et de purée de noix de coco, délicatement adouci par une touche de crème fraîche. Une boisson onctueuse, parfumée et rafraîchissante aux notes florales et exotiques.",مزيج شهي من هريس الورد وجوز الهند ملطف بلمسة من الكريمة الطازجة، مشروب كريمي عطري ومنعش بنفحات زهرية واستوائية.,600,assets/rose-coco-creme.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Warda,وردة,"Un cocktail signature délicatement floral et fruité, inspiré des saveurs de notre enfance. L’alliance subtile de la pêche, de la fraise, de la cerise et de la fleur d’oranger se mélange à la fraîcheur du citron vert et à la douceur du jus d’ananas pour rappeler le goût réconfortant des salades de fruits préparées par nos mamans. Une création douce, parfumée et pleine de nostalgie.",كوكتيل مبتكر بنفحات زهرية وفاكهية مستوحى من ذكريات الطفولة، يجمع الخوخ والفراولة والكرز وزهر البرتقال مع انتعاش الليمون الأخضر وحلاوة عصير الأناناس.,600,assets/warda.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Limonade brésilienne,ليموناضة برازيلية,"Limonade crémeuse et rafraîchissante au citron vert, mixée avec du lait concentré. Un goût exotique et doux venu du Brésil.",ليموناضة كريمية ومنعشة بالليمون الأخضر ممزوجة مع الحليب المكثف لمذاق استوائي ناعم.,500,assets/limonade-bresilienne.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Limonade brésilienne cerises,ليموناضة برازيلية بالكرز,"Limonade crémeuse et rafraîchissante au citron vert, mixée avec du lait concentré. Un goût exotique et doux venu du Brésil.",ليموناضة كريمية ومنعشة بالليمون الأخضر والكرز ممزوجة مع الحليب المكثف لمذاق استوائي ناعم.,600,assets/limonade-bresilienne-cerises.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Piña Colada,بينا كولادا,"Alliance subtile de jus d’ananas frais et de crème de coco onctueuse, délicatement mixée avec de la glace pour une expérience tropicale élégante et rafraîchissante.",تناغم رقيق بين عصير الأناناس الطازج وكريمة جوز الهند الناعمة الممزوجة مع الثلج لتجربة استوائية منعشة.,600,assets/pina-colada.jpg,oui
+Boissons Fraîches / Cocktails Signature,المشروبات الباردة / كوكتيلات مبتكرة,Velvet Hibiscus,فيلفيت الكركديه,"Un cocktail délicat et rafraîchissant mêlant l’intensité florale de l’hibiscus à la douceur exotique de l’ananas et à la vivacité du citron. Le blanc d’œuf apporte une texture onctueuse et aérienne, sublimée par une touche pétillante de Vichy. Un équilibre élégant, frais et légèrement acidulé.",كوكتيل رقيق ومنعش يمزج النكهة الزهرية للكركديه بحلاوة الأناناس وحيوية الليمون، بقوام رغوي ناعم ولمسة فوارة متوازنة.,600,assets/velvet-hibiscus.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Iced Matcha Latte,ماتشا لاتيه مثلج,"Une boisson rafraîchissante et énergisante à base de matcha japonais premium, délicatement mélangé avec du lait froid pour une texture onctueuse et légère. Son goût subtil, à la fois végétal et légèrement sucré, en fait une alternative saine et élégante au café. Servi sur glace pour une pause fraîcheur parfaite à tout moment de la journée.",مشروب منعش من الماتشا الياباني الفاخر الممزوج بالحليب البارد لقوام كريمي وخفيف يقدم مع الثلج.,500,assets/iced-matcha-latte.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Iced Matcha Strawberry Latte,ماتشا لاتيه مثلج بالفراولة,"Une alliance raffinée entre la douceur du lait froid, l’intensité du matcha japonais premium et la fraîcheur fruitée de la fraise. Cette boisson onctueuse et légèrement sucrée offre un parfait équilibre entre notes végétales et gourmandise, servie sur glace pour une expérience rafraîchissante et originale.",تناغم راقٍ بين نعومة الحليب البارد والماتشا الياباني الفاخر وانتعاش الفراولة الطبيعية، يقدم بارداً مع الثلج.,600,assets/iced-matcha-strawberry-latte.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Iced Matcha Salted Caramel Latte,ماتشا لاتيه مثلج بالكراميل المملح,"Une création irrésistible alliant la richesse du matcha japonais premium à la douceur du caramel salé. Mélangé avec du lait froid pour une texture onctueuse, ce latte offre un parfait équilibre entre notes végétales, sucre délicat et une touche salée subtile. Servi sur glace pour une pause à la fois rafraîchissante et intensément gourmande.",ابتكار يجمع غنى الماتشا الياباني الفاخر بحلاوة الكراميل المملح والحليب البارد لقوام كريمي متوازن يقدم مع الثلج.,600,assets/iced-matcha-salted-caramel-latte.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Nuage Pistache,سحابة الفستق,"Boisson onctueuse à base de lait, pistache et lait concentré, coiffée d'une généreuse chantilly, avec un sirop caramel ou framboise au choix.",مشروب كريمي من الحليب والفستق والحليب المكثف، تعلوه طبقة سخية من الشانتيي مع شراب الكراميل أو التوت الأحمر حسب اختياركم.,600,assets/nuage-pistache.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Affogato,أفوغاتو كلاسيكي,"Un dessert italien iconique où une boule de glace vanille onctueuse est délicatement nappée d’un espresso chaud et intense. Un parfait contraste entre chaud et froid, douceur et caractère, pour une expérience à la fois simple et raffinée.",حلوى القهوة الإيطالية الشهيرة حيث تغمر كرة آيس كريم الفانيليا الناعمة بجرعة إسبريسو ساخنة ومركزة.,500,assets/affogato.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Macchiato Caramel glacé,ماكياتو كراميل مثلج,"Lait frais, café, glaçons, mousse de lait, sirop & sauce caramel.",حليب طازج، قهوة، مكعبات ثلج، رغوة الحليب مع شراب وصلصة الكراميل.,400,assets/macchiato-caramel-glace.jpg,oui
+Boissons Fraîches / Cafés Froids & Créations,المشروبات الباردة / القهوة المثلجة والابتكارات,Iced Latte,لاتيه مثلج,"Un espresso intense versé sur du lait frais, le tout servi sur des glaçons pour une boisson rafraîchissante et onctueuse.",جرعة إسبريسو مركزة تسكب فوق الحليب الطازج ومكعبات الثلج لمشروب منعش وكريمي.,400,assets/iced-latte.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Milkshake chocolat,ميلك شيك الشوكولاتة,"Milkshake crémeux au bon goût de chocolat, préparé avec de la glace et du lait frais.",ميلك شيك كريمي غني بمذاق الشوكولاتة، محضر بالآيس كريم والحليب الطازج.,500,assets/milkshake-chocolat.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Milkshake fraise,ميلك شيك الفراولة,"Une boisson onctueuse et rafraîchissante à base de fraises, mêlant douceur fruitée et texture crémeuse.",مشروب كريمي ومنعش بالفراولة يجمع بين الحلاوة الفاكهية والقوام الناعم.,500,assets/milkshake-fraise.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Milkshake vanille,ميلك شيك الفانيليا,"Boisson onctueuse à base de lait frais et glace vanille, douce et réconfortante.",مشروب كريمي ناعم محضر بالحليب الطازج وآيس كريم الفانيليا.,500,assets/milkshake-vanille.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Milkshake pistache,ميلك شيك الفستق,"Milkshake onctueux à la pistache, au goût délicatement sucré et légèrement toasté — une douceur glacée au parfum raffiné.",ميلك شيك كريمي بالفستق المحمص قليلاً وحلاوة متوازنة بعطر راقٍ.,550,assets/milkshake-pistache.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Frappuccino chocolat,فرابوتشينو الشوكولاتة,"Une boisson glacée onctueuse mêlant café, lait et chocolat, pour une pause gourmande et rafraîchissante.",مشروب مثلج كريمي يمزج القهوة والحليب والشوكولاتة لاستراحة شهية ومنعشة.,500,assets/frappuccino-chocolat.jpg,oui
+Boissons Fraîches / Milkshakes & Frappés,المشروبات الباردة / ميلك شيك وفرابيه,Frappuccino caramel,فرابوتشينو الكراميل,"Une boisson glacée douce et veloutée associant café, lait et caramel, pour un équilibre parfait entre fraîcheur et gourmandise.",مشروب مثلج مخملي يجمع القهوة والحليب والكراميل في توازن مثالي بين الانتعاش والحلاوة.,500,assets/frappuccino-caramel.jpg,oui
+Boissons Fraîches / Iced Tea,المشروبات الباردة / شاي مثلج,Iced Tea Pêche,شاي مثلج بالخوخ,La douceur naturelle de la pêche associée à un thé glacé délicat pour une pause fruitée et légère.,حلاوة الخوخ الطبيعية مع شاي مثلج رقيق لاستراحة فاكهية وخفيفة.,500,assets/iced-tea-peche.jpg,oui
+Boissons Fraîches / Iced Tea,المشروبات الباردة / شاي مثلج,Iced Tea Passion,شاي مثلج بفاكهة الباشن,"Une explosion de fraîcheur aux notes exotiques du fruit de la passion, légèrement sucrée et intensément rafraîchissante.",انتعاش غني بنفحات فاكهة الباشن الاستوائية، محلى باعتدال.,500,assets/iced-tea-passion.jpg,oui
+Boissons Fraîches / Iced Tea,المشروبات الباردة / شاي مثلج,Iced Tea Fraises,شاي مثلج بالفراولة,"Thé glacé maison infusé à froid, délicatement parfumé à la fraise avec une touche de fraîcheur et servi sur glace.",شاي مثلج منزلي منقوع على البارد ومعطر بالفراولة الطازجة، يقدم مع الثلج.,500,assets/iced-tea-fraises.jpg,oui
+Boissons Fraîches / Iced Tea,المشروبات الباردة / شاي مثلج,Iced Tea Mangue,شاي مثلج بالمانجو,"Un mélange tropical gourmand aux saveurs riches de mangue, servi bien frais pour un maximum de plaisir.",مزيج استوائي شهي بنكهة المانجو الغنية، يقدم بارداً ومنعشاً.,500,assets/iced-tea-mangue.jpg,oui
+Boissons Fraîches / Mojitos,المشروبات الباردة / موهيتو,Mojito Hibiscus,موهيتو الكركديه,"Un cocktail rafraîchissant aux notes florales d’hibiscus, sublimé par la fraîcheur de la menthe et l’acidité du citron vert, le tout allongé d’une fine eau pétillante. Léger, parfumé et intensément désaltérant.",كوكتيل منعش بنفحات الكركديه الزهرية مع النعناع الطازج وحموضة الليمون الأخضر والمياه الفوارة.,500,assets/mojito-hibiscus.jpg,oui
+Boissons Fraîches / Mojitos,المشروبات الباردة / موهيتو,Red Mojito,موهيتو الفواكه الحمراء,"Mojito revisité aux fruits rouges, frais et légèrement acidulé, avec une touche pétillante irrésistible.",موهيتو مبتكر بالفواكه الحمراء الطازجة ولمسة فوارة منعشة.,500,assets/red-mojito.jpg,oui
+Boissons Fraîches / Mojitos,المشروبات الباردة / موهيتو,Mojito Classique,موهيتو كلاسيكي,"Boisson fraîche et pétillante à base de citron vert et menthe, parfaitement équilibrée pour une pause ultra rafraîchissante.",مشروب فوار ومنعش بالليمون الأخضر وأوراق النعناع الطازجة في توازن مثالي.,500,assets/mojito-classique.jpg,oui
+Boissons Fraîches / Mojitos,المشروبات الباردة / موهيتو,Blue Mojito,بلو موهيتو,"Mojito rafraîchissant au citron vert et menthe, sublimé par une touche de Blue Curaçao pour une saveur exotique et une couleur éclatante.",موهيتو منعش بالليمون الأخضر والنعناع مع لمسة استوائية زرقاء مميزة.,500,assets/blue-mojito.jpg,oui
+Boissons Fraîches / Jus Naturels,المشروبات الباردة / عصائر طبيعية,Cocktail de fruits,كوكتيل فواكه موسمية,"Boisson fraîche et vitaminée, préparée avec un mélange de fruits de saison. Recette selon l’inspiration du jour et les fruits disponibles.",مشروب طازج وغني بالفيتامينات محضر من مزيج فواكه الموسم الطازجة حسب إبداع اليوم.,500,assets/cocktail-de-fruits.jpg,oui
+Boissons Fraîches / Jus Naturels,المشروبات الباردة / عصائر طبيعية,Jus de citron,عصير ليمون طبيعي,,,400,assets/jus-de-citron.jpg,oui
+Boissons Fraîches / Jus Naturels,المشروبات الباردة / عصائر طبيعية,Jus d'orange,عصير برتقال طبيعي,,,400,assets/jus-d-orange.jpg,oui
+Boissons Fraîches / Eaux & Softs,المشروبات الباردة / مياه ومشروبات غازية,Eau gazeuse 33 cl,مياه غازية 33 سل,,,100,assets/eau-gazeuse-33-cl.jpg,oui
+Boissons Fraîches / Eaux & Softs,المشروبات الباردة / مياه ومشروبات غازية,Eau minérale 33 cl,مياه معدنية 33 سل,,,50,assets/eau-minerale-33-cl.jpg,oui
+Boissons Fraîches / Eaux & Softs,المشروبات الباردة / مياه ومشروبات غازية,Canette,مشروب غازي معلب,"Hamoud, Coca-Cola, Schweppes.",حمود بوعلام، كوكاكولا، شويبس.,150,assets/canette.jpg,oui
+Boissons Chaudes / Espressos & Classiques,المشروبات الساخنة / إسبريسو وكلاسيكيات,Espresso,إسبريسو,"Un café serré, riche en arômes, préparé à partir de grains fraîchement moulus.",قهوة مركزة غنية بالعطر، محضرة من حبوب مطحونة طازجة.,150,assets/espresso.jpg,oui
+Boissons Chaudes / Espressos & Classiques,المشروبات الساخنة / إسبريسو وكلاسيكيات,Americano,أمريكانو,"Café allongé, doux et léger, idéal pour une pause prolongée.",قهوة مخففة ناعمة وخفيفة، مثالية لاستراحة هادئة.,250,assets/americano.jpg,oui
+Boissons Chaudes / Espressos & Classiques,المشروبات الساخنة / إسبريسو وكلاسيكيات,Double Espresso,دبل إسبريسو,Deux fois plus de caractère : pour les amateurs de café corsé.,جرعة مضاعفة من القوة والتركيز لعشاق القهوة الأصيلة.,300,assets/double-espresso.jpg,oui
+Boissons Chaudes / Cafés Latté,المشروبات الساخنة / قهوة بالحليب,Cappuccino,كابتشينو,"Un mélange onctueux de café espresso et mousse de lait, pour un équilibre parfait.",مزيج كريمي متوازن من قهوة الإسبريسو ورغوة الحليب الناعمة.,300,assets/cappuccino.jpg,oui
+Boissons Chaudes / Cafés Latté,المشروبات الساخنة / قهوة بالحليب,Cappuccino Caramel,كابتشينو بالكراميل,"Un cappuccino onctueux sublimé par une touche de caramel fondant, pour une alliance douce et gourmande.",كابتشينو كريمي معزز بلمسة من الكراميل الذائب لمزيج ناعم وشهي.,400,assets/cappuccino-caramel.jpg,oui
+Boissons Chaudes / Cafés Latté,المشروبات الساخنة / قهوة بالحليب,Affogato glace vanille artisanale,أفوغاتو بآيس كريم الفانيليا الحرفي,"Une boule de glace vanille artisanale délicatement nappée d’un espresso chaud, pour un contraste parfait entre douceur et intensité.",كرة من آيس كريم الفانيليا الحرفي تغمر برقة بإسبريسو ساخن لتباين مثالي بين النعومة والتركيز.,500,assets/affogato-glace-vanille-artisanale.jpg,oui`;
+
+/* Dictionnaire d'interface strictement séparé (zéro mélange FR/AR). */
+const I18N = {
+  fr: {
+    pageTitle: "COFFEE EAT — La Carte · Restaurant & Café · Bab Ezzouar",
+    srBrand: "COFFEE EAT — Restaurant & Café",
+    cue: "Découvrir la Carte",
+    brandName: "COFFEE EAT",
+    brandMeta: "Sorecal - Bab Ezzouar · 11h30 – 23h00",
+    langGroup: "Choisir la langue",
+    themeToggleLight: "Activer le mode sombre",
+    themeToggleDark: "Activer le mode clair",
+    srSearch: "Rechercher dans la carte",
+    searchPlaceholder: "Rechercher un plat, une boisson…",
+    searchClear: "Effacer la recherche",
+    pillsLabel: "Catégories",
+    introTitle: "La Carte",
+    introSub: "Cuisine généreuse, pizzas napolitaines, desserts maison et boissons signature.",
+    emptyMsg: "Aucun résultat pour cette recherche.",
+    emptyReset: "Voir toute la carte",
+    addr: "Sorecal - Bab Ezzouar",
+    hours: "11h30 – 23h00",
+    ig: "@coffeeat_dz",
+    delivery: "Livraison",
+    fabAria: "Appeler pour une livraison",
+    order: "Commander",
+    close: "Fermer",
+    currency: "DA",
+    footNote: y => `© ${y} COFFEE EAT · Prix en dinars algériens (DA)`,
+    results: (n, q) => `${n} résultat${n > 1 ? "s" : ""} pour « ${q} »`,
+    intros: {
+      "Entrées & Plats": "Une cuisine généreuse, moderne et pleine de saveurs.",
+      "Suggestions du Jour": "Imaginées au fil des jours par notre chef, selon ses inspirations et les saveurs du moment.",
+      "Pizzas": "Pâte napolitaine à fermentation lente, ingrédients soigneusement sélectionnés.",
+      "Pâtes": "Des recettes inspirées de la tradition italienne, revisitées à notre façon.",
+      "Sandwichs & Burgers": "Pains moelleux et garnitures généreuses.",
+      "Desserts": "Des créations maison pour une fin de repas parfaite.",
+      "Gâteaux & Entremets": "Créations artisanales faites maison, préparées avec soin à partir d’ingrédients sélectionnés.",
+      "Boissons Fraîches": "Cocktails signature inspirés de notre culture culinaire algérienne, cafés glacés, shakes et jus pressés.",
+      "Boissons Chaudes": "Grains fraîchement moulus, préparés avec soin."
+    }
+  },
+  ar: {
+    pageTitle: "كوفي إيت — القائمة · مطعم ومقهى · باب الزوار",
+    srBrand: "كوفي إيت — مطعم ومقهى",
+    cue: "اكتشف القائمة",
+    brandName: "كوفي إيت",
+    brandMeta: "سوريكال - باب الزوار · 11:30 – 23:00",
+    langGroup: "اختيار اللغة",
+    themeToggleLight: "تفعيل الوضع الداكن",
+    themeToggleDark: "تفعيل الوضع الفاتح",
+    srSearch: "البحث في القائمة",
+    searchPlaceholder: "ابحث عن طبق أو مشروب…",
+    searchClear: "مسح البحث",
+    pillsLabel: "الأصناف",
+    introTitle: "القائمة",
+    introSub: "أطباق سخية، بيتزا نابولية، حلويات منزلية ومشروبات مبتكرة.",
+    emptyMsg: "لا توجد نتائج مطابقة لهذا البحث.",
+    emptyReset: "عرض كامل القائمة",
+    addr: "سوريكال - باب الزوار",
+    hours: "11:30 – 23:00",
+    ig: "حسابنا على إنستغرام",
+    delivery: "التوصيل",
+    fabAria: "الاتصال لطلب التوصيل",
+    order: "اطلب الآن",
+    close: "إغلاق",
+    currency: "د.ج",
+    footNote: y => `© ${y} كوفي إيت · جميع الأسعار بالدينار الجزائري`,
+    results: (n, q) => `${n} ${n === 1 ? "نتيجة" : "نتائج"} لـ « ${q} »`,
+    intros: {
+      "المقبلات والأطباق": "مأكولات سخية وعصرية غنية بالنكهات.",
+      "اقتراحات اليوم": "أطباق يبدعها الشيف يومياً حسب إلهامه وأطيب مكونات الموسم.",
+      "البيتزا": "عجينة نابولية بطيئة التخمير ومكونات مختارة بعناية.",
+      "الباستا": "وصفات مستوحاة من التقاليد الإيطالية بلمستنا الخاصة.",
+      "السندويشات والبرغر": "خبز طري وحشوات سخية متقنة التحضير.",
+      "الحلويات": "إبداعات منزلية لختام مثالي لوجبتكم.",
+      "الكعك الكامل والحلويات الفاخرة": "كعك حرفي محضر منزلياً بعناية من أجود المكونات.",
+      "المشروبات الباردة": "كوكتيلات مبتكرة مستوحاة من ثقافتنا الجزائرية، قهوة مثلجة، ميلك شيك وعصائر طازجة.",
+      "المشروبات الساخنة": "حبوب بن مطحونة طازجة ومحضرة بعناية."
+    }
+  }
+};
+
+(() => {
+  "use strict";
+  const $ = (s, r = document) => r.querySelector(s);
+  const root = document.documentElement;
+  const HIDDEN_VALUES = new Set(["non", "no", "false", "0", "faux", "n", "لا"]);
+  const fmtFr = new Intl.NumberFormat("fr-FR");
+  const fmtAr = new Intl.NumberFormat("ar-DZ-u-nu-latn");
+  const telHref = "tel:+213" + CONFIG.phone.replace(/\D/g, "").replace(/^0/, "");
+
+  let lang = root.lang === "ar" ? "ar" : "fr";
+  let theme = root.dataset.theme === "dark" ? "dark" : "light";
+  let openItemIndex = null;
+
+  /* ---------- RFC 4180 CSV parser ---------- */
+  function parseCSV(text) {
+    if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+    const rows = []; let row = [], field = "", inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (inQuotes) {
+        if (c === '"') { if (text[i + 1] === '"') { field += '"'; i++; } else inQuotes = false; }
+        else field += c;
+      } else if (c === '"') inQuotes = true;
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\n" || c === "\r") {
+        if (c === "\r" && text[i + 1] === "\n") i++;
+        row.push(field); rows.push(row); row = []; field = "";
+      } else field += c;
+    }
+    if (field !== "" || row.length) { row.push(field); rows.push(row); }
+    return rows.filter(r => r.some(v => v.trim() !== ""));
+  }
+
+  const norm = s => (s || "").toString().normalize("NFD")
+    .replace(/[\u0300-\u036f\u064B-\u065F\u0670]/g, "")
+    .replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
+    .toLowerCase().trim();
+
+  function rowsToItems(rows) {
+    if (rows.length < 2) return [];
+    const head = rows[0].map(h => (h || "").toString().trim().toLowerCase());
+    const col = (...names) => head.findIndex(h => names.includes(h));
+    const ix = {
+      catFr: col("category", "categorie"),
+      catAr: col("category_ar", "categorie_ar"),
+      nameFr: col("name", "nom"),
+      nameAr: col("name_ar", "nom_ar"),
+      descFr: col("description"),
+      descAr: col("description_ar"),
+      price: col("price", "prix"),
+      image: col("image_url", "image", "photo"),
+      available: col("available", "disponible")
+    };
+    if (ix.nameFr < 0 && ix.nameAr < 0) return [];
+    const get = (r, k) => (ix[k] >= 0 && r[ix[k]] != null ? r[ix[k]].trim() : "");
+    return rows.slice(1).map(r => {
+      const priceRaw = get(r, "price").replace(/[^\d]/g, "");
+      const catFr = get(r, "catFr") || "La Carte";
+      const catAr = get(r, "catAr") || catFr;
+      const nameFr = get(r, "nameFr");
+      const nameAr = get(r, "nameAr") || nameFr;
+      const descFr = get(r, "descFr");
+      const descAr = get(r, "descAr");
+      return {
+        category: { fr: catFr, ar: catAr },
+        name: { fr: nameFr || nameAr, ar: nameAr || nameFr },
+        description: { fr: descFr, ar: ix.descAr >= 0 ? descAr : descFr },
+        price: priceRaw ? parseInt(priceRaw, 10) : null,
+        image: get(r, "image"),
+        available: !HIDDEN_VALUES.has(norm(get(r, "available")))
+      };
+    }).filter(it => (it.name.fr || it.name.ar) && it.available);
+  }
+
+  /* ---------- Helpers ---------- */
+  const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const thumbOf = url => { const m = /^(?:\.\/)?assets\/([^/?#]+)\.(?:jpe?g|png|webp)$/i.exec(url); return m ? `assets/thumbs/${m[1]}.webp` : url; };
+  const priceHTML = p => {
+    if (p == null) return "";
+    const num = (lang === "ar" ? fmtAr : fmtFr).format(p);
+    return `${num}<small>${esc(I18N[lang].currency)}</small>`;
+  };
+
+  /* ---------- State & render ---------- */
+  let MENU = rowsToItems(parseCSV(FALLBACK_CSV));
+  let groupsEls = [], spyLock = null;
+  const groupsRoot = $("#groups"), pillsRoot = $("#pills"), q = $("#q"), bar = $("#bar");
+
+  function structure(items) {
+    const groups = new Map();
+    items.forEach((it, i) => {
+      const cat = it.category[lang] || it.category.fr;
+      const [g, ...rest] = cat.split(" / ");
+      const sub = rest.join(" / ").trim();
+      const gk = g.trim();
+      if (!groups.has(gk)) groups.set(gk, new Map());
+      const subs = groups.get(gk);
+      if (!subs.has(sub)) subs.set(sub, []);
+      subs.get(sub).push(i);
+    });
+    return groups;
+  }
+
+  function applyChrome() {
+    const t = I18N[lang];
+    root.lang = lang;
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = t.pageTitle;
+    $("#sr-brand").textContent = t.srBrand;
+    $("#cue-label").textContent = t.cue;
+    $("#bar-brand-name").textContent = t.brandName;
+    $("#bar-brand-meta").textContent = t.brandMeta;
+    $("#lang-group").setAttribute("aria-label", t.langGroup);
+    document.querySelectorAll(".lang-btn").forEach(b => {
+      b.setAttribute("aria-pressed", b.dataset.lang === lang ? "true" : "false");
+    });
+    $("#theme-toggle").setAttribute("aria-label", theme === "dark" ? t.themeToggleDark : t.themeToggleLight);
+    $("#meta-theme").setAttribute("content", theme === "dark" ? "#0E1512" : "#174532");
+    $("#sr-search").textContent = t.srSearch;
+    q.placeholder = t.searchPlaceholder;
+    $("#q-clear").setAttribute("aria-label", t.searchClear);
+    pillsRoot.setAttribute("aria-label", t.pillsLabel);
+    $("#intro-title").textContent = t.introTitle;
+    $("#intro-sub").textContent = t.introSub;
+    $("#empty-msg").textContent = t.emptyMsg;
+    $("#empty-reset").textContent = t.emptyReset;
+    $("#foot-addr").textContent = t.addr;
+    $("#foot-hours").textContent = t.hours;
+    $("#foot-ig").textContent = t.ig;
+    $("#call-label").textContent = t.delivery;
+    $("#fab-label").textContent = t.delivery;
+    $("#fab").setAttribute("aria-label", t.fabAria);
+    $("#sheet-call-label").textContent = t.order;
+    $("#sheet-close").setAttribute("aria-label", t.close);
+    $("#foot-note").textContent = t.footNote(new Date().getFullYear());
+  }
+
+  function render() {
+    const t = I18N[lang];
+    const groups = structure(MENU);
+    let n = 0, gHTML = "", pHTML = "";
+    for (const [g, subs] of groups) {
+      n++;
+      const id = `c-${n}`;
+      pHTML += `<button class="pill" type="button" data-target="${id}">${esc(g)}</button>`;
+      let body = "";
+      for (const [sub, idxs] of subs) {
+        body += `<div class="sub">${sub ? `<h3 class="sub-title"><span>${esc(sub)}</span></h3>` : ""}<ul class="items">`;
+        for (const i of idxs) {
+          const it = MENU[i];
+          const name = it.name[lang];
+          const desc = it.description[lang];
+          const img = it.image ? `<span class="item-media"><img src="${esc(thumbOf(it.image))}" data-full="${esc(it.image)}" alt="" width="336" height="336" loading="lazy" decoding="async"></span>` : "";
+          body += `<li class="item" data-i="${i}"><button class="item-btn${it.image ? "" : " no-img"}" type="button" data-i="${i}">${img}<span class="item-body"><span class="item-head"><span class="item-name">${esc(name)}</span><span class="item-price">${priceHTML(it.price)}</span></span>${desc ? `<span class="item-desc">${esc(desc)}</span>` : ""}</span></button></li>`;
+        }
+        body += `</ul></div>`;
+      }
+      const intro = t.intros[g] ? `<p class="group-intro">${esc(t.intros[g])}</p>` : "";
+      gHTML += `<section class="group" id="${id}" aria-labelledby="${id}-t"><header class="group-head"><span class="group-num">${String(n).padStart(2, "0")}</span><h2 class="group-title" id="${id}-t">${esc(g)}</h2>${intro}</header>${body}</section>`;
+    }
+    groupsRoot.innerHTML = gHTML;
+    pillsRoot.innerHTML = pHTML;
+    groupsEls = [...groupsRoot.querySelectorAll(".group")];
+    groupsRoot.querySelectorAll(".item-media img").forEach(watchImg);
+    applySearch(false);
+    if (openItemIndex != null && $("#sheet").open) populateSheet(openItemIndex);
+    spy();
+  }
+
+  function watchImg(img) {
+    const done = () => img.classList.add("is-loaded");
+    if (img.complete && img.naturalWidth) done();
+    img.addEventListener("load", done);
+    img.addEventListener("error", () => {
+      const full = img.dataset.full;
+      if (full && img.getAttribute("src") !== full) { img.src = full; return; }
+      const btn = img.closest(".item-btn"); if (btn) btn.classList.add("no-img");
+      const med = img.closest(".item-media"); if (med) med.remove();
+    });
+  }
+
+  /* ---------- Theme & Language toggles ---------- */
+  function setTheme(next) {
+    theme = next === "dark" ? "dark" : "light";
+    root.dataset.theme = theme;
+    try { localStorage.setItem("ce_theme", theme); } catch (_) {}
+    const t = I18N[lang];
+    $("#theme-toggle").setAttribute("aria-label", theme === "dark" ? t.themeToggleDark : t.themeToggleLight);
+    $("#meta-theme").setAttribute("content", theme === "dark" ? "#0E1512" : "#174532");
+  }
+  $("#theme-toggle").addEventListener("click", () => setTheme(theme === "dark" ? "light" : "dark"));
+
+  function setLang(next) {
+    if (next !== "fr" && next !== "ar") return;
+    if (next === lang) return;
+    lang = next;
+    try { localStorage.setItem("ce_lang", lang); } catch (_) {}
+    q.value = "";
+    applyChrome();
+    render();
+  }
+  $("#lang-group").addEventListener("click", e => {
+    const btn = e.target.closest(".lang-btn");
+    if (btn) setLang(btn.dataset.lang);
+  });
+
+  /* ---------- Smooth cover -> menu transition ---------- */
+  const smoothBehavior = () => matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  $("#discover-cue").addEventListener("click", e => {
+    e.preventDefault();
+    const top = $("#menu-start").getBoundingClientRect().top + scrollY;
+    window.scrollTo({ top, behavior: smoothBehavior() });
+  });
+  $("#bar-brand").addEventListener("click", e => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: smoothBehavior() });
+  });
+
+  /* ---------- Live Search (strictly active language) ---------- */
+  function applySearch(scroll = true) {
+    const term = norm(q.value);
+    $("#q-clear").hidden = !term;
+    const words = term.split(/\s+/).filter(Boolean);
+    let total = 0;
+    groupsEls.forEach(g => {
+      let gCount = 0;
+      g.querySelectorAll(".sub").forEach(sub => {
+        let sCount = 0;
+        sub.querySelectorAll(".item").forEach(li => {
+          const it = MENU[+li.dataset.i];
+          const hay = norm(`${it.name[lang]} ${it.description[lang]} ${it.category[lang]}`);
+          const ok = !words.length || words.every(w => hay.includes(w));
+          li.hidden = !ok; if (ok) sCount++;
+        });
+        sub.hidden = !sCount; gCount += sCount;
+      });
+      g.hidden = !gCount; total += gCount;
+      const pill = pillsRoot.querySelector(`[data-target="${g.id}"]`);
+      if (pill) pill.disabled = !gCount;
+    });
+    const res = $("#results");
+    res.hidden = !words.length;
+    res.textContent = words.length ? (total ? I18N[lang].results(total, q.value.trim()) : "") : "";
+    $("#empty").hidden = !(words.length && !total);
+    if (scroll && words.length) {
+      const top = $("#menu").getBoundingClientRect().top + scrollY - stickyH();
+      if (scrollY > top) window.scrollTo({ top, behavior: "auto" });
+    }
+    spy();
+  }
+  q.addEventListener("input", () => applySearch());
+  q.addEventListener("keydown", e => { if (e.key === "Escape") { q.value = ""; applySearch(); } if (e.key === "Enter") q.blur(); });
+  $("#q-clear").addEventListener("click", () => { q.value = ""; applySearch(); q.focus(); });
+  $("#empty-reset").addEventListener("click", () => { q.value = ""; applySearch(); });
+
+  /* ---------- Sticky bar, pills & scroll-spy ---------- */
+  const stickyH = () => bar.offsetHeight;
+  new ResizeObserver(() => root.style.setProperty("--sticky-h", stickyH() + "px")).observe(bar);
+
+  function setActive(id) {
+    pillsRoot.querySelectorAll(".pill").forEach(p => {
+      const on = p.dataset.target === id;
+      if (on && p.getAttribute("aria-current") !== "true") {
+        p.setAttribute("aria-current", "true");
+        p.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      } else if (!on) p.removeAttribute("aria-current");
+    });
+  }
+
+  function spy() {
+    if (spyLock) return;
+    const vis = groupsEls.filter(g => !g.hidden);
+    if (!vis.length) return setActive(null);
+    const line = stickyH() + 44;
+    let cur = vis[0];
+    for (const g of vis) { if (g.getBoundingClientRect().top <= line) cur = g; else break; }
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && $("#contact").getBoundingClientRect().top > innerHeight * .5) cur = vis[vis.length - 1];
+    setActive(cur.id);
+  }
+  let ticking = false;
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; spy(); }); } }, { passive: true });
+  addEventListener("resize", spy, { passive: true });
+
+  pillsRoot.addEventListener("click", e => {
+    const p = e.target.closest(".pill"); if (!p || p.disabled) return;
+    const target = document.getElementById(p.dataset.target); if (!target) return;
+    const top = target.getBoundingClientRect().top + scrollY - stickyH() + 6;
+    setActive(p.dataset.target);
+    clearTimeout(spyLock);
+    spyLock = setTimeout(() => { spyLock = null; spy(); }, 900);
+    window.scrollTo({ top, behavior: smoothBehavior() });
+  });
+  addEventListener("scrollend", () => { if (spyLock) { clearTimeout(spyLock); spyLock = null; spy(); } });
+
+  /* Stuck shadow + floating delivery visibility (never over cover or footer) */
+  const sentinel = document.createElement("div"); bar.before(sentinel);
+  new IntersectionObserver(([e]) => bar.classList.toggle("is-stuck", !e.isIntersecting && e.boundingClientRect.top < 0)).observe(sentinel);
+  const fab = $("#fab"); let coverOut = false, footIn = false;
+  const syncFab = () => fab.classList.toggle("is-on", coverOut && !footIn);
+  new IntersectionObserver(([e]) => { coverOut = !e.isIntersecting; syncFab(); }, { threshold: 0.08 }).observe($("#top"));
+  new IntersectionObserver(([e]) => { footIn = e.isIntersecting; syncFab(); }).observe($("#contact"));
+
+  /* ---------- Item sheet ---------- */
+  const sheet = $("#sheet");
+  function populateSheet(idx) {
+    const it = MENU[idx]; if (!it) return;
+    openItemIndex = idx;
+    const btn = groupsRoot.querySelector(`.item-btn[data-i="${idx}"]`);
+    const media = $("#sheet-media"), img = $("#sheet-img");
+    const hasImg = !!it.image && !(btn && btn.classList.contains("no-img"));
+    media.hidden = !hasImg;
+    if (hasImg) {
+      img.src = it.image; img.alt = it.name[lang];
+      img.onerror = () => { const th = thumbOf(it.image); if (img.getAttribute("src") !== th) img.src = th; else media.hidden = true; };
+    }
+    $("#sheet-cat").textContent = (it.category[lang] || "").replace(" / ", " · ");
+    $("#sheet-name").textContent = it.name[lang];
+    const desc = it.description[lang];
+    $("#sheet-desc").textContent = desc;
+    $("#sheet-desc").hidden = !desc;
+    $("#sheet-price").innerHTML = priceHTML(it.price);
+  }
+
+  groupsRoot.addEventListener("click", e => {
+    const b = e.target.closest(".item-btn"); if (!b) return;
+    populateSheet(+b.dataset.i);
+    sheet.showModal();
+  });
+  $("#sheet-close").addEventListener("click", () => sheet.close());
+  sheet.addEventListener("close", () => { openItemIndex = null; });
+  sheet.addEventListener("click", e => { if (e.target === sheet) sheet.close(); });
+
+  /* ---------- Google Sheets live sync ---------- */
+  async function syncSheet() {
+    const url = (CONFIG.googleSheetCsvUrl || "").trim();
+    if (!url) return;
+    try {
+      const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const items = rowsToItems(parseCSV(await res.text()));
+      if (items.length) { MENU = items; render(); }
+    } catch (err) {
+      console.warn("[COFFEE EAT] Google Sheet indisponible — menu intégré affiché.", err);
+    }
+  }
+
+  /* ---------- Init ---------- */
+  $("#call-num").textContent = CONFIG.phone;
+  ["#call", "#fab", "#sheet-call"].forEach(s => $(s).href = telHref);
+  applyChrome();
+  render();
+  syncSheet();
+})();
+</script>
+</body>
+</html>
