@@ -598,8 +598,18 @@ html[data-theme="light"] .fab svg{color:var(--gold)}
 .sheet::backdrop{background:rgba(8,14,11,.68)}
 .sheet[open]{animation:sheet-up .28s var(--ease)}
 @keyframes sheet-up{from{transform:translateY(28px);opacity:0}}
-.sheet-media{position:relative;aspect-ratio:3/2;background:var(--surface)}
-.sheet-media img{width:100%;height:100%;object-fit:cover}
+.sheet-media{position:relative;aspect-ratio:3/2;background:var(--surface);overflow:hidden}
+.sheet-media.is-loading::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(110deg,transparent 25%,rgba(197,168,114,.14) 45%,transparent 65%);
+  background-size:200% 100%;
+  animation:sheet-shimmer 1.25s ease-in-out infinite;
+}
+@keyframes sheet-shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+.sheet-media img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .26s var(--ease)}
+.sheet-media img.is-loaded{opacity:1}
 .sheet-media[hidden]{display:none}
 .sheet-close{
   position:absolute;
@@ -1453,16 +1463,58 @@ const I18N = {
 
   /* ---------- Item sheet ---------- */
   const sheet = $("#sheet");
+  function resetSheetImage() {
+    const media = $("#sheet-media");
+    media.classList.remove("is-loading");
+    const blank = document.createElement("img");
+    blank.id = "sheet-img";
+    blank.alt = "";
+    blank.width = 828;
+    blank.height = 552;
+    media.replaceChildren(blank);
+  }
+
   function populateSheet(idx) {
     const it = MENU[idx]; if (!it) return;
     openItemIndex = idx;
     const btn = groupsRoot.querySelector(`.item-btn[data-i="${idx}"]`);
-    const media = $("#sheet-media"), img = $("#sheet-img");
+    const media = $("#sheet-media"), prevImg = $("#sheet-img");
     const hasImg = !!it.image && !(btn && btn.classList.contains("no-img"));
     media.hidden = !hasImg;
-    if (hasImg) {
-      img.src = it.image; img.alt = it.name[lang];
-      img.onerror = () => { const th = thumbOf(it.image); if (img.getAttribute("src") !== th) img.src = th; else media.hidden = true; };
+    if (!hasImg) {
+      resetSheetImage();
+    } else {
+      const key = `${idx}:${it.image}`;
+      if (prevImg && prevImg.dataset.key === key && prevImg.classList.contains("is-loaded")) {
+        prevImg.alt = it.name[lang];
+      } else {
+        const freshImg = document.createElement("img");
+        freshImg.id = "sheet-img";
+        freshImg.width = 828;
+        freshImg.height = 552;
+        freshImg.decoding = "async";
+        freshImg.alt = it.name[lang];
+        freshImg.dataset.key = key;
+        media.classList.add("is-loading");
+        media.replaceChildren(freshImg);
+
+        const markLoaded = () => {
+          freshImg.classList.add("is-loaded");
+          media.classList.remove("is-loading");
+        };
+        freshImg.addEventListener("load", markLoaded);
+        freshImg.addEventListener("error", () => {
+          const th = thumbOf(it.image);
+          if (th && freshImg.getAttribute("src") !== th) {
+            freshImg.src = th;
+          } else {
+            media.classList.remove("is-loading");
+            media.hidden = true;
+          }
+        });
+        freshImg.src = it.image;
+        if (freshImg.complete && freshImg.naturalWidth > 0) markLoaded();
+      }
     }
     $("#sheet-cat").textContent = (it.category[lang] || "").replace(" / ", " · ");
     $("#sheet-name").textContent = it.name[lang];
@@ -1478,7 +1530,10 @@ const I18N = {
     sheet.showModal();
   });
   $("#sheet-close").addEventListener("click", () => sheet.close());
-  sheet.addEventListener("close", () => { openItemIndex = null; });
+  sheet.addEventListener("close", () => {
+    openItemIndex = null;
+    resetSheetImage();
+  });
   sheet.addEventListener("click", e => { if (e.target === sheet) sheet.close(); });
 
   /* ---------- Google Sheets live sync ---------- */
